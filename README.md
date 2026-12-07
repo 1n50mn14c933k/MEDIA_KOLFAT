@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0"><img src="https://img.shields.io/badge/Windows-2.5.0_Stable-0078D4?style=flat-square&labelColor=181818" alt="Windows Stable 2.5.0"></a>
-  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta"><img src="https://img.shields.io/badge/Linux-2.4.0_Beta-FF812E?style=flat-square&labelColor=181818" alt="Linux Beta 2.4.0"></a>
+  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux"><img src="https://img.shields.io/badge/Linux-2.5.0_Stable-FF812E?style=flat-square&labelColor=181818" alt="Linux Stable 2.5.0"></a>
   <img src="https://img.shields.io/badge/macOS-2.4.0_Beta-8B5CF6?style=flat-square&labelColor=181818" alt="macOS Apple Silicon 2.4.0 Beta released">
   <img src="https://img.shields.io/badge/Price-FREE-16A34A?style=flat-square&labelColor=181818" alt="Free">
   <img src="https://img.shields.io/badge/Privacy-Local--First-0F766E?style=flat-square&labelColor=181818" alt="Local-first">
@@ -152,7 +152,7 @@ Today, MEDIA KOLFAT has grown far beyond that first experiment.
 
 The Windows application is publicly available through the Microsoft Store, offering photo and video organization, duplicate detection, library browsing, photo rotation, and guided file management.
 
-The project has also expanded to Linux and macOS Apple Silicon, both available as experimental public beta releases.
+The project has also expanded to Linux, now available as a full Stable release, and macOS Apple Silicon, available as an experimental Public Beta.
 
 And this journey is far from over.
 
@@ -199,7 +199,7 @@ Thank you for supporting an independent project and helping shape what MEDIA KOL
 | Platform | Release | Format | Official downloads |
 |---|---|---|---|
 | 🪟 **Windows x64** | **Stable 2.5.0** | `.exe` / Store | [Windows installer](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe) · [SHA-256](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_SHA256.txt) · [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) |
-| 🐧 **Linux x64** | **Public Beta 2.4.0** | `.AppImage` | [Download AppImage](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-linux-beta/MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage) · [SHA-256 checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-linux-beta/MEDIA_KOLFAT_Linux_Beta_2.4.0_SHA256.txt) |
+| 🐧 **Linux x64** | **Stable 2.5.0** | `.deb` / `.rpm` / `.pkg.tar.zst` / `.AppImage` | [DEB](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat_2.5.0-1_amd64.deb) · [RPM](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1.x86_64.rpm) · [pacman](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1-x86_64.pkg.tar.zst) · [AppImage](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage) · [SHA-256](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/SHA256SUMS) |
 | 🍎 **macOS Apple Silicon (M-series)** | **Public Beta 2.4.0** | `.dmg` | [Download DMG](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-macos-beta/MEDIA_KOLFAT_macOS_Beta_2.4.0_arm64.dmg) · [SHA-256 checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-macos-beta/MEDIA_KOLFAT_macOS_Beta_2.4.0_SHA256.txt) |
 
 <p align="center"><img src="assets/official-downloads-security-notice-v2.svg" alt="Official downloads only: use trusted KOLFAT sources, avoid third-party installers and verify checksums" width="1000"></p>
@@ -212,7 +212,7 @@ Thank you for supporting an independent project and helping shape what MEDIA KOL
 
 ## MEDIA KOLFAT Core Capabilities
 
-The Windows edition combines guided organization with advanced tools for local photo and video libraries.
+The Windows and Linux Stable editions combine guided organization with advanced tools for local photo and video libraries.
 
 - 🧭 **Guided and Advanced Modes** for different user needs, with simpler Guided steps and richer Advanced controls
 - 🔍 **Automatic Computer Scan** with read-only folder discovery and smarter recommendations for photos and videos
@@ -226,7 +226,7 @@ The Windows edition combines guided organization with advanced tools for local p
 - 🗂️ **Metadata & Unknown Dates** handling when reliable capture dates are unavailable
 - 🗃️ **Organize by Date** for predictable media folder structures
 - 🏷️ **Smart Batch Renaming** with naming-pattern selection and confirmation
-- 📋 **COPY and MOVE workflows:** Guided Mode uses COPY; Windows Advanced Mode offers opt-in MOVE with safeguards
+- 📋 **COPY and MOVE workflows:** Guided Mode uses COPY; Windows and Linux Advanced Mode offer opt-in MOVE with safeguards
 - 📄 **Offline HTML organization reports**, plus factual **TXT reports** and existing **JSON/CSV exports** where supported
 - 🕘 **Activity History** for completed scans and organization operations
 - 🔄 **Manual Photo Rotation** with multi-select, batch rotation, left, right, 180° and batch Undo
@@ -245,11 +245,11 @@ The Windows edition combines guided organization with advanced tools for local p
 - 🌍 **English, Persian (Farsi), German and Spanish**, including right-to-left (RTL) presentation for Persian
 - 🌑 **Dedicated dark interface** with ongoing usability, stability and performance improvements
 
-MEDIA KOLFAT uses local-first processing. **Windows is the stable edition**; Linux and macOS Apple Silicon have separate experimental public betas with a smaller feature set. Routine organization does not require media-library uploads.
+MEDIA KOLFAT uses local-first processing. **Windows and Linux are Stable editions (2.5.0)**; macOS Apple Silicon remains an experimental 2.4.0 Public Beta with a smaller feature set. Linux requires x86_64, glibc 2.38+ and X11 or XWayland; see the [Linux release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) for compatibility. Routine organization does not require media-library uploads.
 
 **Important:** COPY preserves source files; MOVE can remove source files after a successful transfer. Verify your destination and keep independent backups of irreplaceable media.
 
-For version-specific additions and fixes, see the [Windows 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0) and [CHANGELOG.md](CHANGELOG.md).
+For version-specific additions and fixes, see the [Windows 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0) and the [Linux 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), plus [CHANGELOG.md](CHANGELOG.md).
 
 ## Why choose MEDIA KOLFAT?
 
@@ -263,7 +263,7 @@ Organize, protect and manage your photos and videos without subscriptions, compl
 |---|---|---|---|---|---|
 | **🖥️ OS SUPPORT** | | | | | |
 | 🪟 Windows | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 🐧 Linux | 🧪 Beta | ❌ | ❌ | ❌ | ❌ |
+| 🐧 Linux | ✅ | ❌ | ❌ | ❌ | ❌ |
 | 🍎 macOS | 🧪 Beta | ✅ | ❌ | ✅ | ✅ |
 | 📱 iOS / Android | ❌ | ✅ | ◐ | ✅ | ✅ |
 | **💎 PRICING & PRIVACY** | | | | | |
@@ -328,7 +328,7 @@ Do **not** publish suspected security vulnerabilities in public Issues. See [SEC
 
 MEDIA KOLFAT is publicly available through Microsoft Store and official GitHub Releases.
 
-Current **stable Windows release**: **2.5.0** ([GitHub EXE and checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0)). The Microsoft Store is a separate distribution channel and may offer a different package version. Linux and macOS Apple Silicon remain on separate 2.4.0 Public Beta tracks. Earlier Windows versions remain documented in [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases) and [CHANGELOG.md](CHANGELOG.md).
+Current **stable Windows release**: **2.5.0** ([GitHub EXE and checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0)). The Microsoft Store is a separate distribution channel and may offer a different package version. The current [Linux Stable release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) is **2.5.0**, with DEB, RPM, pacman and AppImage packages, verified on Debian 13, Fedora 44 and Arch Linux. macOS Apple Silicon remains on its separate 2.4.0 Public Beta track. Earlier Windows versions remain documented in [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Roadmap
 
@@ -376,10 +376,10 @@ See [LICENSE.md](LICENSE.md) for the repository's proprietary rights notice and 
     </td>
     <td align="center" width="33%" valign="middle">
       <h3>🐧 LINUX</h3>
-      <sub>PUBLIC BETA · APPIMAGE</sub>
+      <sub>STABLE · DEB / RPM / PACMAN / APPIMAGE</sub>
       <p>
         <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases">
-          <img alt="Live Linux AppImage download count" src="assets/download-count-linux.svg" height="32">
+          <img alt="Live Linux package download count" src="assets/download-count-linux.svg" height="32">
         </a>
       </p>
     </td>

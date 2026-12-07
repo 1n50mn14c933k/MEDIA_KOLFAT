@@ -1,6 +1,6 @@
 # MEDIA KOLFAT Support
 
-MEDIA KOLFAT **2.0.0** (Microsoft Store package **2.0.0.0**) is available through Microsoft Store and GitHub Releases:
+MEDIA KOLFAT **2.5.0 Stable** is available for Windows and Linux through official GitHub Releases. Windows is also distributed through Microsoft Store; macOS Apple Silicon remains a 2.4.0 Public Beta:
 
 https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare
 
@@ -42,7 +42,7 @@ When diagnosing a problem, first verify:
 
 More detailed troubleshooting guidance is maintained at https://kolfat.app/support/.
 
-## Windows Stable 2.0.0
+## Windows Stable 2.5.0
 
 - **Guided or Advanced:** choose the experience that suits your level of control.
 - **COPY or MOVE:** use COPY if you want to retain your originals at the source. Select MOVE intentionally when you want originals transferred; verify the destination and retain a backup of important media.
@@ -57,13 +57,14 @@ More detailed troubleshooting guidance is maintained at https://kolfat.app/suppo
 
 For unexpected organization results, stop further file operations until you have checked the source, destination and operation report. Do not delete backups while investigating.
 
-## Linux Public Beta 2.4.0
+## Linux Stable 2.5.0
 
-- Use the [official Linux AppImage and checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta) only.
-- **MOVE is disabled**, including in Advanced Mode. COPY leaves source originals in place.
-- 2.4.0 passed reported automated and WSLg startup checks, but native Ubuntu GUI testing of this exact AppImage remains unverified.
-- Include your Linux distribution, desktop environment, architecture, AppImage version, and sanitized errors in bug reports.
-- Keep backups of valuable media. See the [platform guide](docs/PLATFORMS_AND_DOWNLOADS.md).
+- Download only the [official Linux release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) (DEB, RPM, pacman or AppImage) and verify [SHA256SUMS](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/SHA256SUMS).
+- Guided COPY preserves originals; Advanced MOVE is available with safeguards. Verify the destination and retain backups.
+- Requires x86_64, glibc 2.38+ and X11 or XWayland. Native Wayland and ARM64 are not supported.
+- Packages were verified on Debian 13, Fedora 44 and Arch Linux. AppImage may require FUSE or the documented extraction fallback.
+- Include your distribution, desktop environment, package format, app version and sanitized errors in bug reports.
+- See the [platform guide](docs/PLATFORMS_AND_DOWNLOADS.md) for installation and limitations.
 
 ## Feature requests
 
@@ -80,13 +81,13 @@ See [SECURITY.md](SECURITY.md).
 ## Installation
 
 - **Microsoft Store:** https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare
-- **Official GitHub Windows x64 EXE:** https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_Setup.exe
-- **SHA-256 checksum:** https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_SHA256.txt
+- **Official GitHub Windows x64 EXE:** https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe
+- **SHA-256 checksum:** https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_SHA256.txt
 
-- **Linux x64 Public Beta:** [Separate AppImage release and checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta)
-- **macOS:** Not released; future port targets Apple Silicon (M-series) only, not Intel.
+- **Linux x64 Stable:** [2.5.0 packages and checksums](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux)
+- **macOS:** [2.4.0 Public Beta](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-macos-beta), Apple Silicon only; MOVE disabled, unsigned and not notarized.
 
-Store installations update through Microsoft Store; direct EXE and Linux AppImage installations require the appropriate official GitHub release. Details: [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md). Do not disable Windows security controls or use unofficial mirrors.
+Store installations update through Microsoft Store; direct EXE and Linux package installations require the appropriate official GitHub release. Details: [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md). Do not disable Windows security controls or use unofficial mirrors.
 
 ## Legal and privacy
 

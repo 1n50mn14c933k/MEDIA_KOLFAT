@@ -6,9 +6,20 @@ This changelog covers public product releases. Internal development builds, priv
 
 Public GitHub releases use `MAJOR.MINOR.PATCH` versioning. Microsoft Store packages use the Windows four-part version format, for example `2.0.0.0`.
 
+## [2.5.0-linux] — 2026-12-07 (Linux Stable)
+
+- First Linux Stable release, with Guided and Advanced functionality aligned with Windows 2.5.0.
+- Smarter discovery, Timeline, Advanced Search, Smart Batch Renaming, redesigned Settings, HTML/TXT reports and improved navigation.
+- Guided COPY and safeguarded Advanced MOVE are available; Browse Library advances to Plan Organization after confirmation.
+- Four x86_64 package formats: DEB, RPM, pacman and AppImage, with SHA-256 checksums.
+- Verified on clean Debian 13, Fedora 44 and Arch Linux installations; X11/XWayland, glibc 2.38+ required.
+- Published validation: 942 automated tests passed (9 environment skips), 98 additional acceptance checks and 383 release-gate checks passed.
+
+[Linux 2.5.0 Stable release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) · [Platform guide](docs/PLATFORMS_AND_DOWNLOADS.md)
+
 ## [Unreleased]
 
-Future production changes will be documented here before publication. **MEDIA KOLFAT remains free forever.** Linux and macOS Apple Silicon are available as separate experimental 2.4.0 Public Beta releases.
+Future production changes will be documented here before publication. **MEDIA KOLFAT remains free forever.** Linux 2.5.0 is Stable; macOS Apple Silicon remains a separate experimental 2.4.0 Public Beta.
 
 ---
 

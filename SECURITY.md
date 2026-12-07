@@ -41,22 +41,22 @@ Do not publish:
 
 ## Supported releases
 
-- **Windows Stable:** MEDIA KOLFAT **2.0.0** (Microsoft Store package **2.0.0.0**).
-- **Linux Public Beta:** **2.4.0**, experimental AppImage with **MOVE disabled**; beta testing and support are more limited than Windows Stable.
+- **Windows Stable:** MEDIA KOLFAT **2.5.0** (Store availability may differ).
+- **Linux Stable:** [**2.5.0**](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), x86_64 DEB, RPM, pacman and AppImage; Advanced MOVE available with safeguards. Verify SHA-256 checksums and review platform-specific limitations.
 - **macOS Public Beta:** **2.4.0**, Apple Silicon (M-series) DMG; beta testing and support are limited.
 
 The official [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md) explains distribution and validation boundaries.
 
-Users should obtain updates from their official distribution channel: Microsoft Store for Store installations and GitHub Releases for standalone EXE installations. Check [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases) for current release information.
+Users should obtain updates from their official distribution channel: Microsoft Store for Store installations and GitHub Releases for standalone EXE, Linux and macOS package installations. Check [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases) for current release information.
 
 Microsoft Store:
 https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare
 
-Linux pre-releases are experimental, not production-stable; private development builds are not public releases.
+Historical Linux pre-releases remain experimental; current Linux 2.5.0 is Stable; private development builds are not public releases.
 
 ## Official software distribution
 
-Official distribution is through [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) and [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.0.0). Windows and Linux use **separate** GitHub Releases. The current GitHub Windows EXE is unsigned; a SHA-256 checksum helps detect file changes but does not by itself establish publisher identity.
+Official distribution is through [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) and [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases). Windows and Linux use **separate** GitHub Releases. The current GitHub Windows EXE is unsigned; a SHA-256 checksum helps detect file changes but does not by itself establish publisher identity.
 
 Do not trust production installers from third-party mirrors unless KOLFAT explicitly identifies that source as official.
 
