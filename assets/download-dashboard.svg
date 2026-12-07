@@ -6,20 +6,20 @@
 <text x="1060" y="74" fill="#b3b3b3" text-anchor="end" font-family="Arial,sans-serif" font-size="13">Official GitHub release assets | Hourly checks</text>
 <path d="M38 91H1062" stroke="#444"/>
 <text x="45" y="123" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="16">ALL PLATFORMS - TOTAL PACKAGE DOWNLOADS</text>
-<text x="45" y="172" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">123</text>
+<text x="45" y="172" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">133</text>
 <text x="285" y="165" fill="#aaa" font-family="Arial,sans-serif" font-size="14">Each download counts a release asset, not an installation</text>
 <rect x="38" y="195" width="329" height="149" rx="14" fill="#171717" stroke="#555"/>
 <rect x="52" y="212" width="5" height="22" rx="2" fill="#e8edf1"/>
 <text x="66" y="231" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">WINDOWS</text>
-<text x="54" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">119</text>
-<text x="54" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +0.0 downloads/hour</text>
+<text x="54" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">121</text>
+<text x="54" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +0.3 downloads/hour</text>
 <text x="54" y="332" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="11">2 downloadable package(s)</text>
 <rect x="385" y="195" width="329" height="149" rx="14" fill="#171717" stroke="#555"/>
 <rect x="399" y="212" width="5" height="22" rx="2" fill="#ff914d"/>
 <text x="413" y="231" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">LINUX</text>
-<text x="401" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">3</text>
-<text x="401" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +0.0 downloads/hour</text>
-<text x="401" y="332" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="11">1 downloadable package(s)</text>
+<text x="401" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">11</text>
+<text x="401" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +1.1 downloads/hour</text>
+<text x="401" y="332" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="11">5 downloadable package(s)</text>
 <rect x="732" y="195" width="329" height="149" rx="14" fill="#171717" stroke="#555"/>
 <rect x="746" y="212" width="5" height="22" rx="2" fill="#9ca4ad"/>
 <text x="760" y="231" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">macOS</text>
@@ -38,7 +38,7 @@
 <text x="83" y="468.0" text-anchor="end" fill="#aaa" font-family="Arial,sans-serif" font-size="13">150</text>
 <path d="M95 415.0H1040" stroke="#383838" stroke-dasharray="4 6"/>
 <text x="83" y="420.0" text-anchor="end" fill="#aaa" font-family="Arial,sans-serif" font-size="13">200</text>
-<polyline points="95.0,595.5 119.2,595.5 143.5,595.5 167.7,574.4 191.9,572.4 216.2,571.5 240.4,565.7 264.6,560.9 288.8,560.9 313.1,560.0 337.3,556.1 361.5,556.1 385.8,552.3 410.0,544.6 434.2,543.6 458.5,537.9 482.7,536.0 506.9,535.0 531.2,529.2 555.4,529.2 579.6,529.2 603.8,527.3 628.1,522.5 652.3,522.5 676.5,520.6 700.8,520.6 725.0,520.6 749.2,518.7 773.5,518.7 797.7,513.9 821.9,512.9 846.2,512.0 870.4,509.1 894.6,509.1 918.8,506.2 943.1,504.3 967.3,504.3 991.5,493.7 1015.8,492.8 1040.0,492.8" fill="none" stroke="#e8edf1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="95.0,595.5 119.2,595.5 143.5,595.5 167.7,574.4 191.9,572.4 216.2,571.5 240.4,565.7 264.6,560.9 288.8,560.9 313.1,560.0 337.3,556.1 361.5,556.1 385.8,552.3 410.0,544.6 434.2,543.6 458.5,537.9 482.7,536.0 506.9,535.0 531.2,529.2 555.4,529.2 579.6,529.2 603.8,527.3 628.1,522.5 652.3,522.5 676.5,520.6 700.8,520.6 725.0,520.6 749.2,518.7 773.5,518.7 797.7,513.9 821.9,512.9 846.2,512.0 870.4,509.1 894.6,509.1 918.8,506.2 943.1,504.3 967.3,504.3 991.5,493.7 1015.8,492.8 1040.0,490.8" fill="none" stroke="#e8edf1" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="95.0" cy="595.5" r="4.5" fill="#e8edf1"/>
 <circle cx="119.2" cy="595.5" r="4.5" fill="#e8edf1"/>
 <circle cx="143.5" cy="595.5" r="4.5" fill="#e8edf1"/>
@@ -78,8 +78,8 @@
 <circle cx="967.3" cy="504.3" r="4.5" fill="#e8edf1"/>
 <circle cx="991.5" cy="493.7" r="4.5" fill="#e8edf1"/>
 <circle cx="1015.8" cy="492.8" r="4.5" fill="#e8edf1"/>
-<circle cx="1040.0" cy="492.8" r="4.5" fill="#e8edf1"/>
-<polyline points="119.2,607.0 143.5,607.0 167.7,604.1 191.9,604.1 216.2,604.1 240.4,604.1 264.6,604.1 288.8,604.1 313.1,604.1 337.3,604.1 361.5,604.1 385.8,604.1 410.0,604.1 434.2,604.1 458.5,604.1 482.7,604.1 506.9,604.1 531.2,604.1 555.4,604.1 579.6,604.1 603.8,604.1 628.1,604.1 652.3,604.1 676.5,604.1 700.8,604.1 725.0,604.1 749.2,604.1 773.5,604.1 797.7,604.1 821.9,604.1 846.2,604.1 870.4,604.1 894.6,604.1 918.8,604.1 943.1,604.1 967.3,604.1 991.5,604.1 1015.8,604.1 1040.0,604.1" fill="none" stroke="#ff914d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="1040.0" cy="490.8" r="4.5" fill="#e8edf1"/>
+<polyline points="119.2,607.0 143.5,607.0 167.7,604.1 191.9,604.1 216.2,604.1 240.4,604.1 264.6,604.1 288.8,604.1 313.1,604.1 337.3,604.1 361.5,604.1 385.8,604.1 410.0,604.1 434.2,604.1 458.5,604.1 482.7,604.1 506.9,604.1 531.2,604.1 555.4,604.1 579.6,604.1 603.8,604.1 628.1,604.1 652.3,604.1 676.5,604.1 700.8,604.1 725.0,604.1 749.2,604.1 773.5,604.1 797.7,604.1 821.9,604.1 846.2,604.1 870.4,604.1 894.6,604.1 918.8,604.1 943.1,604.1 967.3,604.1 991.5,604.1 1015.8,604.1 1040.0,596.4" fill="none" stroke="#ff914d" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="119.2" cy="607.0" r="4.5" fill="#ff914d"/>
 <circle cx="143.5" cy="607.0" r="4.5" fill="#ff914d"/>
 <circle cx="167.7" cy="604.1" r="4.5" fill="#ff914d"/>
@@ -118,7 +118,7 @@
 <circle cx="967.3" cy="604.1" r="4.5" fill="#ff914d"/>
 <circle cx="991.5" cy="604.1" r="4.5" fill="#ff914d"/>
 <circle cx="1015.8" cy="604.1" r="4.5" fill="#ff914d"/>
-<circle cx="1040.0" cy="604.1" r="4.5" fill="#ff914d"/>
+<circle cx="1040.0" cy="596.4" r="4.5" fill="#ff914d"/>
 <polyline points="167.7,606.0 191.9,606.0 216.2,606.0 240.4,606.0 264.6,606.0 288.8,606.0 313.1,606.0 337.3,606.0 361.5,606.0 385.8,606.0 410.0,606.0 434.2,606.0 458.5,606.0 482.7,606.0 506.9,606.0 531.2,606.0 555.4,606.0 579.6,606.0 603.8,606.0 628.1,606.0 652.3,606.0 676.5,606.0 700.8,606.0 725.0,606.0 749.2,606.0 773.5,606.0 797.7,606.0 821.9,606.0 846.2,606.0 870.4,606.0 894.6,606.0 918.8,606.0 943.1,606.0 967.3,606.0 991.5,606.0 1015.8,606.0 1040.0,606.0" fill="none" stroke="#9ca4ad" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="167.7" cy="606.0" r="4.5" fill="#9ca4ad"/>
 <circle cx="191.9" cy="606.0" r="4.5" fill="#9ca4ad"/>
@@ -169,12 +169,13 @@
 <path d="M38 674H1062" stroke="#444"/>
 <text x="42" y="703" fill="#eee" font-family="Arial,sans-serif" font-size="19" font-weight="700">Published package downloads</text>
 <text x="50" y="735" fill="#ddd" font-family="Arial,sans-serif" font-size="14">WINDOWS  |  MEDIA_KOLFAT_2.0.0_Setup.exe</text>
-<text x="1038" y="735" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">111</text>
+<text x="1038" y="735" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">113</text>
 <text x="50" y="764" fill="#ddd" font-family="Arial,sans-serif" font-size="14">WINDOWS  |  MEDIA_KOLFAT_2.5.0_Setup.exe</text>
 <text x="1038" y="764" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">8</text>
 <text x="50" y="793" fill="#ddd" font-family="Arial,sans-serif" font-size="14">LINUX  |  MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage</text>
 <text x="1038" y="793" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">3</text>
-<text x="50" y="822" fill="#ddd" font-family="Arial,sans-serif" font-size="14">macOS  |  MEDIA_KOLFAT_macOS_Beta_2.4.0_arm64.dmg</text>
-<text x="1038" y="822" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
-<text x="42" y="864" fill="#999" font-family="Arial,sans-serif" font-size="12">Last checked: 2026-12-07 02:53 UTC  |  Excludes checksums, source archives and draft releases  |  No in-app tracking</text>
+<text x="50" y="822" fill="#ddd" font-family="Arial,sans-serif" font-size="14">LINUX  |  MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage</text>
+<text x="1038" y="822" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
+<text x="50" y="853" fill="#aaa" font-family="Arial,sans-serif" font-size="12">+ 4 additional package(s) included in the totals</text>
+<text x="42" y="864" fill="#999" font-family="Arial,sans-serif" font-size="12">Last checked: 2026-12-07 10:18 UTC  |  Excludes checksums, source archives and draft releases  |  No in-app tracking</text>
 </svg>

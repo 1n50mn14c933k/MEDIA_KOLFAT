@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repository": "1n50mn14c933k/MEDIA_KOLFAT",
-  "updated_at_utc": "2026-12-07T02:53:41Z",
+  "updated_at_utc": "2026-12-07T10:18:55Z",
   "totals": {
-    "windows": 119,
-    "linux": 3,
+    "windows": 121,
+    "linux": 11,
     "macos": 1
   },
   "assets": [
@@ -13,9 +13,9 @@
       "name": "MEDIA_KOLFAT_2.0.0_Setup.exe",
       "os": "windows",
       "version": "v2.0.0",
-      "download_count": 111,
+      "download_count": 113,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-07T02:53:41Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
       "state": "published"
     },
     {
@@ -25,7 +25,7 @@
       "version": "v2.4.0-linux-beta",
       "download_count": 3,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-07T02:53:41Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
       "state": "published"
     },
     {
@@ -35,7 +35,7 @@
       "version": "v2.4.0-macos-beta",
       "download_count": 1,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-07T02:53:41Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
       "state": "published"
     },
     {
@@ -45,7 +45,47 @@
       "version": "v2.5.0",
       "download_count": 8,
       "first_seen_at_utc": "2026-11-19T17:23:15Z",
-      "last_seen_at_utc": "2026-12-07T02:53:41Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
+      "state": "published"
+    },
+    {
+      "id": 844700940,
+      "name": "media-kolfat-2.5.0-1.x86_64.rpm",
+      "os": "linux",
+      "version": "v2.5.0-linux",
+      "download_count": 2,
+      "first_seen_at_utc": "2026-12-07T10:18:55Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
+      "state": "published"
+    },
+    {
+      "id": 844700943,
+      "name": "media-kolfat_2.5.0-1_amd64.deb",
+      "os": "linux",
+      "version": "v2.5.0-linux",
+      "download_count": 2,
+      "first_seen_at_utc": "2026-12-07T10:18:55Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
+      "state": "published"
+    },
+    {
+      "id": 844700946,
+      "name": "media-kolfat-2.5.0-1-x86_64.pkg.tar.zst",
+      "os": "linux",
+      "version": "v2.5.0-linux",
+      "download_count": 2,
+      "first_seen_at_utc": "2026-12-07T10:18:55Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
+      "state": "published"
+    },
+    {
+      "id": 844700950,
+      "name": "MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage",
+      "os": "linux",
+      "version": "v2.5.0-linux",
+      "download_count": 2,
+      "first_seen_at_utc": "2026-12-07T10:18:55Z",
+      "last_seen_at_utc": "2026-12-07T10:18:55Z",
       "state": "published"
     }
   ]
