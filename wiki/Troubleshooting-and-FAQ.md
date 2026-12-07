@@ -1,6 +1,10 @@
 # Troubleshooting and Frequently Asked Questions
 
-These checks are for MEDIA KOLFAT **2.0.0** on Windows.
+These checks are for MEDIA KOLFAT **2.5.0** on Windows and Linux (Windows-specific checks are labeled below).
+
+## Linux package will not start
+
+Confirm x86_64, glibc 2.38+ and X11 or XWayland. Native Wayland and ARM64 are not supported. Verify SHA256SUMS and choose the correct package format. For AppImage FUSE problems, see the extraction fallback in the [Linux release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux). Report your distribution, desktop environment and package format.
 
 ## I cannot find the newest version in Microsoft Store
 
@@ -32,7 +36,7 @@ EXIF or other date metadata can be missing, inconsistent or altered by exports a
 
 ## Thumbnails, previews or rotation look wrong
 
-Check the original file in another trusted image viewer. If a problem is reproducible, record your Windows version, MEDIA KOLFAT version, the relevant action and a sanitized screenshot.
+Check the original file in another trusted image viewer. If a problem is reproducible, record your OS version, MEDIA KOLFAT version, the relevant action and a sanitized screenshot.
 
 ## Why isn't Select All Visible selecting the entire library?
 
@@ -44,7 +48,7 @@ Normal local organization workflows do not require uploading the library to KOLF
 
 ## Reporting a problem
 
-Use [GitHub Issues](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues) for reproducible defects. Include: app version, Windows version, steps, expected outcome, actual outcome and **sanitized** logs/screenshots. Use [Discussions](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/discussions) for usage questions. Security vulnerabilities must be reported privately.
+Use [GitHub Issues](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues) for reproducible defects. Include: app version, OS version, steps, expected outcome, actual outcome and **sanitized** logs/screenshots. Use [Discussions](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/discussions) for usage questions. Security vulnerabilities must be reported privately.
 
 ## I installed the GitHub EXE but it does not update in Microsoft Store
 

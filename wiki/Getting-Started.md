@@ -1,10 +1,11 @@
 # Getting Started with MEDIA KOLFAT
 
-This guide is for first-time users and people who prefer clear, predictable steps. It applies to the **Windows release 2.0.0**.
+This guide is for first-time users and people who prefer clear, predictable steps. It applies to the **Windows and Linux Stable 2.5.0**.
 
 ## Before you begin
 
-- Install or update through the [official Microsoft Store listing](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) or download the [official GitHub Windows x64 EXE](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_Setup.exe). The EXE version does not receive automatic Store updates.
+- Install or update through the [official Microsoft Store listing](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) or download the [official GitHub Windows x64 EXE](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe). The EXE version does not receive automatic Store updates.
+- On Linux x86_64, choose DEB, RPM, pacman or AppImage from the [official Linux release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), verify SHA256SUMS and follow the installation instructions. Requires glibc 2.38+ and X11/XWayland.
 - Keep a separate backup of important photos and videos.
 - Make sure the drive or network location containing your files is connected and accessible.
 - Choose a destination with enough free space.

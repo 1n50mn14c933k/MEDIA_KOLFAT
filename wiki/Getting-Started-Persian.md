@@ -1,12 +1,14 @@
 # شروع کار با MEDIA KOLFAT
 
-**راهنمای فارسی نسخه ۱.۸.۰ — Windows**
+**راهنمای فارسی نسخه پایدار ۲.۵.۰ — Windows و Linux**
+
+نسخه پایدار لینوکس برای x86_64 در قالب‌های DEB، RPM، pacman و AppImage منتشر شده است. برای دانلود و بررسی SHA-256 به [صفحه رسمی انتشار لینوکس](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) مراجعه کنید. به glibc 2.38 یا جدیدتر و X11 یا XWayland نیاز است.
 
 MEDIA KOLFAT برای مرتب‌سازی عکس‌ها و ویدیوهای شما طراحی شده است. برای شروع، بهتر است از حالت راهنمای گام‌به‌گام (Guided Mode) و روش COPY استفاده کنید.
 
 ## پیش از شروع
 
-۱. برنامه را از [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) یا [نصاب رسمی GitHub برای ویندوز](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_Setup.exe) نصب کنید. نسخه GitHub به‌روزرسانی خودکار Microsoft Store را دریافت نمی‌کند.  
+۱. برنامه را از [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) یا [نصاب رسمی GitHub برای ویندوز](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe) نصب کنید. نسخه GitHub به‌روزرسانی خودکار Microsoft Store را دریافت نمی‌کند.  
 ۲. از عکس‌ها و ویدیوهای مهم خود روی یک فضای ذخیره‌سازی جداگانه نسخهٔ پشتیبان تهیه کنید.  
 ۳. از اتصال هارد اکسترنال یا مسیر شبکه و کافی بودن فضای مقصد مطمئن شوید.  
 ۴. ابتدا برنامه را با چند فایل آزمایشی اجرا کنید.
