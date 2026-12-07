@@ -44,7 +44,7 @@ def classify(name, tag=""):
     if EXCLUDE.search(name):
         return None
     # Portable native binaries and OS-specific package formats.
-    if lower.endswith((".appimage", ".deb", ".rpm", ".flatpak", ".snap")):
+    if lower.endswith((".appimage", ".deb", ".rpm", ".pkg.tar.zst", ".flatpak", ".snap")):
         return "linux"
     if lower.endswith((".exe", ".msi", ".msix", ".msixbundle", ".appx", ".appxbundle")):
         return "windows"

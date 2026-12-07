@@ -9,7 +9,7 @@
 | Platform | Status | Package | Source | Important limitation |
 |---|---|---|---|---|
 | **Windows x64** | **2.5.0 Stable** | GitHub EXE or Microsoft Store | [Windows 2.5.0 release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0) / [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) | GitHub EXE is unsigned; Advanced MOVE is opt-in |
-| **Linux x64** | **2.4.0 Public Beta** | **AppImage** | [Separate Linux Beta release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta) | Experimental; **COPY only; MOVE disabled** |
+| **Linux x64** | **2.5.0 Stable** | DEB, RPM, pacman, AppImage | [Linux Stable release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) | Guided COPY and safeguarded Advanced MOVE; glibc 2.38+, X11/XWayland |
 | **macOS Apple Silicon (M-series, arm64)** | **2.4.0 Public Beta** | DMG | [macOS Beta 2.4.0 release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-macos-beta) | Experimental; **COPY only, MOVE disabled**, unsigned and not notarized |
 | **macOS Intel (x64)** | **Not targeted** | None | None | Not part of the planned macOS port |
 
@@ -30,25 +30,22 @@ Get-FileHash .\MEDIA_KOLFAT_2.5.0_Setup.exe -Algorithm SHA256
 
 Compare the calculated hash to the checksum published alongside the **same release asset**. A checksum checks file integrity, but **does not independently authenticate the publisher**.
 
-## Linux x64 Public Beta
+## Linux x64 Stable 2.5.0
 
-The GitHub Linux release offers the **AppImage and its SHA-256 checksum only**. Other package types, if distributed in the future, belong in their appropriate stores or distribution repositories rather than GitHub release downloads.
+Download the appropriate package and [SHA256SUMS](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/SHA256SUMS) from the [official release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux).
 
-1. Download [MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-linux-beta/MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage) and the [corresponding checksum](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.4.0-linux-beta/MEDIA_KOLFAT_Linux_Beta_2.4.0_SHA256.txt).
-2. Compute and compare the checksum with the published value:
+| Format | Download | Installation |
+|---|---|---|
+| Debian/Ubuntu | [DEB](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat_2.5.0-1_amd64.deb) | `sudo apt install ./media-kolfat_2.5.0-1_amd64.deb` |
+| Fedora/RPM distributions | [RPM](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1.x86_64.rpm) | `sudo dnf install ./media-kolfat-2.5.0-1.x86_64.rpm` (use the appropriate package manager on other distributions) |
+| Arch Linux | [pacman](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1-x86_64.pkg.tar.zst) | `sudo pacman -U ./media-kolfat-2.5.0-1-x86_64.pkg.tar.zst` |
+| Portable | [AppImage](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage) | `chmod +x MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage`, then execute it |
 
-   ```bash
-   sha256sum MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage
-   ```
+Before installing, verify the downloaded package against SHA256SUMS using `sha256sum --ignore-missing -c SHA256SUMS` in the download directory and confirm the intended file reports OK.
 
-3. On a compatible x64 Linux desktop, make the file executable and launch it:
+**Requirements:** x86_64, glibc 2.38+, X11 or XWayland. Native Wayland and ARM64 are not supported. The runtime is bundled; AppImage may require FUSE or the documented extraction fallback. The pacman package is unsigned; do not weaken package-manager security globally.
 
-   ```bash
-   chmod +x MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage
-   ./MEDIA_KOLFAT_Linux_Beta_2.4.0_x86_64.AppImage
-   ```
-
-**Safety and testing:** Guided COPY retains source originals. **MOVE is disabled even in Advanced Mode.** The 2.4.0 release has reported automated validation (**49 focused tests passed**) and a WSLg startup check, but interactive native Ubuntu testing for **this exact 2.4.0 AppImage remains unverified** in the published documentation. A prior beta completed native Ubuntu 26.04.1 GUI/COPY testing with 101 sample photos. Do not confuse the earlier result with a test of the 2.4.0 binary. Always keep independent backups of irreplaceable media.
+**Validation:** Debian 13, Fedora 44 and Arch Linux were verified, including AppImage on all three. Guided COPY and safeguarded Advanced MOVE are available. Keep independent backups. See the [release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) for detailed requirements, installation and testing limitations.
 
 ## macOS Apple Silicon Public Beta
 

@@ -7,7 +7,7 @@ systems, including **experimental pre-releases**.
 ## Platforms and package types
 
 - 🪟 **Windows:** EXE, MSI, MSIX, MSIXBundle, AppX, AppXBundle.
-- 🐧 **Linux:** AppImage, DEB, RPM, Flatpak and Snap packages.
+- 🐧 **Linux:** AppImage, DEB, RPM, pacman (`.pkg.tar.zst`), Flatpak and Snap packages.
 - 🍎 **macOS:** DMG and PKG, plus explicitly platform-named portable archives.
 
 OS-qualified portable archives such as Linux `.tar.gz` and macOS `.zip`
@@ -75,7 +75,7 @@ The monitor independently checks live release counts, allowing 30 minutes after 
 
 ## Primary badges and scheduled-snapshot failure mode
 
-The Windows EXE and Linux AppImage badges on the README use the official Shields.io GitHub Downloads (specific asset, specific tag) endpoint. These independently read GitHub Release asset download counts without waiting for a GitHub Actions scheduler run. They deliberately exclude checksum assets and are cached by the badge provider; the GitHub Releases pages show authoritative counts. The macOS badge is intentionally absent until a public macOS package exists. When new versions are released, maintainers must update the tracked asset/tag URLs or add new badges.
+The README badges display lifetime downloads across published versions of Windows, Linux and macOS, including retired assets preserved in the ledger. Checksums and source archives are excluded. Linux 2.5.0 Stable includes DEB, RPM, pacman and AppImage packages; all four count toward the Linux total.
 
 GitHub Actions scheduled jobs are **best effort**; missed schedule events do not automatically launch new runs. Therefore, the SVG chart is labeled as a historical snapshot and collapsed below the primary badges. The monitor's last-success workflow badge was removed from the README to avoid showing a misleading green state when no recent monitor job has run. This is a presentation fallback, not a guarantee that the hourly scheduler has recovered.
 

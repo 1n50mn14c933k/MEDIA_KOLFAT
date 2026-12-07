@@ -16,7 +16,7 @@ body:
     attributes:
       label: MEDIA KOLFAT version
       description: Find the installed version in the application's About section.
-      placeholder: e.g. Windows 2.0.0 or Linux Beta 2.4.0
+      placeholder: e.g. Windows 2.5.0 or Linux 2.5.0 Stable
     validations:
       required: true
 

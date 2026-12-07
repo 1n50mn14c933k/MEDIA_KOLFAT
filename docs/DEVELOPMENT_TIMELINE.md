@@ -13,7 +13,7 @@
 | 2026-10-19 | [1.8.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v1.8.0) | COPY/MOVE safeguards, pause/resume/cancel and progress |
 | 2026-10-27 | [2.0.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.0.0) | Microsoft Store 2.0.0.0 and standalone Windows EXE |\n| **2026-11-19** | **[2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0)** | Smarter Guided discovery, Timeline, Advanced Search, Smart Batch Renaming, redesigned Settings and offline HTML reporting |
 
-## Linux — Experimental Beta
+## Linux — Stable 2.5.0
 
 | Time | Milestone | Verification |
 |---|---|---|
@@ -23,7 +23,9 @@
 | October 2026 | Beta 2.3 | Native Ubuntu 26.04.1 GUI startup and Guided COPY of **101 sample photos**, with report |
 | **2026-10-28** | **[2.4.0 Public Beta](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta)** | AppImage and SHA-256 checksum available, **49 focused tests passed / 0 failed** in reported validation; WSLg startup passed |
 
-**Testing boundary:** Successful native Ubuntu COPY applies to an **earlier Beta**, not the 2.4.0 AppImage. The 2.4.0 AppImage has not been independently tested interactively on native Ubuntu 26.04 and remains experimental.
+| **2026-12-07** | **[2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux)** | DEB, RPM, pacman and AppImage; Windows feature alignment, Advanced MOVE, verified on Debian 13, Fedora 44 and Arch Linux |
+
+**Historical testing boundary:** Successful native Ubuntu COPY applies to an **earlier Beta**, not the 2.4.0 AppImage. The 2.4.0 AppImage has not been independently tested interactively on native Ubuntu 26.04 and remains experimental.
 
 ## macOS Apple Silicon — Experimental Beta
 
@@ -35,15 +37,15 @@ macOS native compatibility and beta safety testing remain ongoing. Intel Macs ar
 
 ## Current priorities
 
-- **Linux MOVE:** Disabled. Source deletion requires safety guarantees that have not yet been established.
-- **Linux compatibility:** Native AppImage 2.4.0 testing; settings reset, desktop integration and broader distribution testing.
+- **Linux MOVE:** Available in Advanced Mode with safeguards in 2.5.0 Stable; continue validating filesystem safety.
+- **Linux compatibility:** Expand distribution testing; current requirements are x86_64, glibc 2.38+ and X11/XWayland.
 - **Windows:** Maintain stable 2.5.0 and respond to user feedback without compromising existing releases.
 - **macOS:** Public Beta 2.4.0 is available for Apple Silicon. Further validation and stable-release criteria remain open.
 
 ## Distribution and support
 
 - [Windows Stable 2.5.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0): EXE and Microsoft Store.
-- [Linux Beta 2.4.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-linux-beta): AppImage and SHA-256 checksum **only** on GitHub; other package formats belong in appropriate stores or distro repositories.
+- [Linux Stable 2.5.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux): DEB, RPM, pacman and AppImage with SHA-256 checksums.
 - [macOS Apple Silicon Beta 2.4.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-macos-beta): DMG and checksum on GitHub; MOVE disabled.\n- [Report bugs](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues): include OS, desktop environment, version, steps and sanitized errors. Keep independent backups of important media.
 
 [Platform and download guide](PLATFORMS_AND_DOWNLOADS.md) · [README](../README.md) · [Roadmap](../ROADMAP.md) · [Product website](https://kolfat.app/en/Media_Kolfat/)
