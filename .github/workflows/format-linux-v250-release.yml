@@ -1,0 +1,201 @@
+name: Format Linux 2.5.0 release notes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/format-linux-v250-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media-kolfat-linux-v250-release-format
+  cancel-in-progress: false
+
+jobs:
+  format:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Update only Linux 2.5.0 release title and notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = "1n50mn14c933k/MEDIA_KOLFAT"
+          endpoint="repos/$GH_REPO/releases/472019845"
+          gh api "$endpoint" > before.json
+          jq -e '.tag_name == "v2.5.0-linux" and .draft == false and .prerelease == false and .immutable == true' before.json >/dev/null
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v2.5.0
+          cat > release.md <<'KOLFAT_RELEASE_NOTES_EOF'
+          MEDIA KOLFAT **2.5.0** brings smarter media discovery, improved navigation, Timeline & Search, richer reports, and safer, clearer organization workflows to Linux.
+          
+          **Published:** December 7, 2026  
+          **Platform:** Linux x64 (AMD64)  
+          **Distribution:** GitHub DEB, RPM, pacman and AppImage  
+          **Release channel:** Stable  
+          **Languages:** English, Persian (RTL), German, Spanish  
+          **Price:** Free
+          
+          Version 2.5.0 helps users find their media more easily, move through Guided and Advanced workflows with clearer navigation, and review organization results in readable reports.
+          
+          ## ✨ What's New
+          
+          - 🧭 **Smarter Guided Mode:** Automatic media discovery, recommended folders, a Show All Folders option and fewer scanning steps.
+          - 🖼️ **Better Library Browsing:** Improved folder and date navigation, filtering and media previews.
+          - 🗂️ **Advanced Navigation:** Cleaner menus, improved folder management and smoother page transitions.
+          - 📅 **Timeline:** Browse media by year, month and day, including Unknown Dates.
+          - 🔍 **Advanced Search:** Combine folder, date, media-type and search filters.
+          - 🏷️ **Smart Batch Renaming:** Rename multiple files with improved pattern controls and confirmations.
+          - ⚙️ **Redesigned Settings:** Six organized categories for easier configuration.
+          - 📦 **Safer COPY & MOVE:** Clearer readiness checks, improved collision handling and stronger Advanced MOVE safeguards.
+          - 📁 **Organization Improvements:** Better folder selection, organization patterns and operation feedback.
+          - 📊 **HTML Reports:** Readable offline reports alongside TXT and existing JSON/CSV exports.
+          - ➡️ **Navigation Fixes:** More reliable Next buttons and Guided/Advanced workflow transitions, including Browse Library → Plan Organization.
+          - 🌍 **Localization:** Refinements for English, German, Spanish and Persian (RTL).
+          - ✨ **UI & Reliability:** More consistent controls, compact layouts, clearer confirmations and bug fixes.
+          
+          *Linux 2.5.0 is a separate Stable release alongside [Windows 2.5.0](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0). It replaces the experimental Linux 2.4.0 Beta; macOS 2.4.0 remains a Public Beta.*
+          
+          ---
+          
+          ## ⬇️ Download MEDIA KOLFAT
+          
+          > ### 📦 Official GitHub Linux DEB Download
+          >
+          > **[Download MEDIA KOLFAT 2.5.0 for Debian / Ubuntu x64](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat_2.5.0-1_amd64.deb)**
+          
+          > ### 🎩 Official GitHub Linux RPM Download
+          >
+          > **[Download MEDIA KOLFAT 2.5.0 for Fedora / openSUSE x64](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1.x86_64.rpm)**
+          
+          > ### 🌀 Official GitHub Linux pacman Download
+          >
+          > **[Download MEDIA KOLFAT 2.5.0 for Arch Linux x64](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/media-kolfat-2.5.0-1-x86_64.pkg.tar.zst)**
+          
+          > ### 🚀 Official GitHub Linux AppImage Download
+          >
+          > **[Download MEDIA KOLFAT 2.5.0 for Linux x64 (AppImage)](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage)**
+          
+          > ### 🔐 SHA-256 Checksums
+          >
+          > **[SHA-256 checksum file](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/SHA256SUMS)**
+          
+          <details>
+          <summary><strong>📦 Package formats, installation and system requirements</strong></summary>
+          
+          ## 📦 Four package formats
+          
+          | Format | File | Best for | Install |
+          | --- | --- | --- | --- |
+          | **Debian package** | `media-kolfat_2.5.0-1_amd64.deb` | Debian, Ubuntu, Linux Mint, Pop!\_OS | `sudo apt install ./media-kolfat_2.5.0-1_amd64.deb` |
+          | **RPM package** | `media-kolfat-2.5.0-1.x86_64.rpm` | Fedora, openSUSE, RHEL / Rocky / AlmaLinux | `sudo dnf install ./media-kolfat-2.5.0-1.x86_64.rpm` |
+          | **pacman package** | `media-kolfat-2.5.0-1-x86_64.pkg.tar.zst` | Arch Linux, EndeavourOS, Manjaro | `sudo pacman -U ./media-kolfat-2.5.0-1-x86_64.pkg.tar.zst` |
+          | **AppImage** | `MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage` | any x86_64 distribution, no installation | `chmod +x MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage && ./MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage` |
+          
+          All four formats contain the **identical application payload** — the same files, byte for byte, verified by digest.
+          
+          ## 🔧 System requirements
+          
+          - **Architecture:** x86_64 (AMD64) only — no 32-bit, no ARM builds.
+          - **GNU libc (glibc):** **2.38 or newer**. Debian 13, Fedora 44 and current Arch Linux satisfy this; Ubuntu 22.04 and older distributions do not.
+          - **Display server:** **X11**. On Wayland desktops the app runs through XWayland; native Wayland is not supported.
+          - **Runtime:** nothing to install. Each package carries its own **.NET 10.0.14 runtime** and application-local **ICU 74.2** data in `/opt/media-kolfat`, so no system .NET is required.
+          - **Libraries:** fontconfig, libX11, libXcursor, libXext, libXi, libXrandr, libXrender, and a GCC 12+ `libstdc++` / `libgcc`.
+          - **Disk:** about **157 MB** installed. The AppImage installs nothing but keeps a temporary extraction cache of roughly 150 MB under `/tmp` while it runs.
+          
+          ## 🚀 Installing and running
+          
+          1. Download the file for your distribution (and `SHA256SUMS`) into one folder and [verify the checksums](#-verify-integrity-sha-256).
+          2. Install with the command from the table above, or simply run the AppImage.
+          3. Start **MEDIA KOLFAT** from your application menu, or run `media-kolfat` in a terminal. The AppImage is started by executing the file itself.
+          
+          Everything stays on your computer: the catalog and settings live in `~/.local/share/MEDIA_KOLFAT`, which the packages never write to during install or upgrade, and your photos and videos are only touched by the organisation actions you confirm in the app.
+          
+          </details>
+          
+          <details>
+          <summary><strong>⚠️ Compatibility, verified distributions and quality status</strong></summary>
+          
+          ## ✅ Verified distributions
+          
+          Each package was installed and launched on a **clean install** of its own distribution, using that distribution's own package manager with nothing pre-installed, and the AppImage was run on all three:
+          
+          - **Debian 13 (trixie)** — `.deb`, AppImage
+          - **Fedora 44** — `.rpm`, AppImage
+          - **Arch Linux** — `.pkg.tar.zst`, AppImage
+          
+          ## ⚠️ Known compatibility limitations
+          
+          - **X11 only.** The window sits in XWayland on Wayland sessions; there is no native Wayland backend yet.
+          - **x86_64 only.** No ARM64 / Raspberry Pi builds, and no 32-bit builds.
+          - **glibc 2.38 floor.** Older distributions will refuse the package or fail to start; this is a hard requirement of the bundled runtime.
+          - **The pacman package is not GPG-signed** and there is no AUR package yet, so `pacman -U` will warn about the unsigned package and ask for confirmation.
+          - **AppImage needs FUSE.** On systems without `libfuse2`, or inside containers, start it with `./MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage --appimage-extract-and-run`, or unpack once with `--appimage-extract` and run the binary inside. While running, the AppImage also keeps a hash-named extraction cache of about 150 MB in `/tmp`.
+          - **Fonts.** The Linux build ships the **Inter** font family, while Windows uses **Segoe UI**; the layout is identical, the letterforms are not.
+          - **Hardware information** shown in Settings reports real Linux CPU, memory, GPU and OS strings, so those lines differ from the Windows app by design.
+          
+          ## 🧪 Quality status
+          
+          - **Manual acceptance testing on Linux was completed successfully** before publication, covering the Guided workflow and the Advanced workflows — sources, library, timeline, search, duplicates, batch rename, settings and the Organize COPY and MOVE workflows, including the Browse Library navigation.
+          - **Automated:** 942 unit and integration tests pass with zero failures (9 documented environment skips), plus 98 Linux packaging, filesystem-safety and end-to-end acceptance checks.
+          - **Release gate:** a 383-point validation pass over the published files — package structure, manifest names, digests and payload identity across all four formats — completed with 383 checks passed, 0 failed.
+          
+          </details>
+          
+          <details>
+          <summary><strong>🔐 Verify integrity (SHA-256)</strong></summary>
+          
+          <a id="-verify-integrity-sha-256"></a>
+          
+          ### SHA-256 verification
+          
+          Download [SHA256SUMS](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0-linux/SHA256SUMS) together with the packages into the same folder, then run:
+          
+          ```bash
+          sha256sum -c SHA256SUMS
+          ```
+          
+          Every line must report `OK`. The full expected digests:
+          
+          | File | SHA-256 |
+          | --- | --- |
+          | `media-kolfat_2.5.0-1_amd64.deb` | `24f243094f20816fa569f9ba6d22d52b793cb8e74136a38c94f05f87cc772c4c` |
+          | `media-kolfat-2.5.0-1.x86_64.rpm` | `1a13832dd2106ea91f4e4e7b4517a9f4c0ba2978ea0f413b73ffa8df495f278b` |
+          | `media-kolfat-2.5.0-1-x86_64.pkg.tar.zst` | `69c8c34d65cc13552c524b4996fe81fe7f5a7b0301e2bd9c79babff8e1c85456` |
+          | `MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage` | `897d2feff8203ea198ef05fa2185c9a4114312b6056c15f8448c4d84844ce166` |
+          
+          On Windows PowerShell: `Get-FileHash .\media-kolfat_2.5.0-1_amd64.deb -Algorithm SHA256`
+          
+          </details>
+          
+          ## 🔐 Privacy and Local Processing
+          
+          MEDIA KOLFAT is designed for local photo and video management. Normal organization workflows process files on your Linux computer without requiring your library to be uploaded to KOLFAT servers. MEDIA KOLFAT is free and contains no advertising.
+          
+          ---
+          
+          Thank you for using MEDIA KOLFAT! 🖤
+          
+          **ORDER FROM CHAOS.**
+          
+          <p align="center">
+            <a href="https://ko-fi.com/kolfat_app">
+              <img src="https://img.shields.io/badge/%F0%9F%A7%B9%F0%9F%AA%A3%E2%9D%A4%EF%B8%8F-Keep_Our_Maid_Alive%2C_Strong_%26_Cleaning%21-FF812E?style=for-the-badge&amp;labelColor=181818" alt="🧹🪣❤️ Keep Our Maid Alive, Strong &amp; Cleaning!" width="720">
+            </a>
+          </p>
+          KOLFAT_RELEASE_NOTES_EOF
+          jq -n --arg name 'MEDIA KOLFAT 2.5.0 | Linux 🐧' --rawfile body release.md '{name:$name,body:$body,make_latest:"false"}' > patch.json
+          gh api --method PATCH "$endpoint" --input patch.json >/dev/null
+          gh api "$endpoint" > after.json
+          jq -e --arg name 'MEDIA KOLFAT 2.5.0 | Linux 🐧' --rawfile body release.md '.name == $name and (.body | rtrimstr("\n")) == ($body | rtrimstr("\n"))' after.json >/dev/null
+          for f in before after; do
+            jq -S '{id,tag_name,target_commitish,draft,prerelease,immutable,published_at,assets:(.assets | map({id,name,digest,size,browser_download_url}) | sort_by(.id))}' "$f.json" > "$f.protected.json"
+          done
+          diff -u before.protected.json after.protected.json
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v2.5.0
+          echo 'Verified release title, Markdown, unchanged assets and Windows Latest.'
