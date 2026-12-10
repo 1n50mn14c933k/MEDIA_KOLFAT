@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "1n50mn14c933k/MEDIA_KOLFAT",
-  "updated_at_utc": "2026-12-10T03:45:47Z",
+  "updated_at_utc": "2026-12-10T18:58:11Z",
   "totals": {
-    "windows": 124,
+    "windows": 125,
     "linux": 11,
     "macos": 1
   },
@@ -13,9 +13,9 @@
       "name": "MEDIA_KOLFAT_2.0.0_Setup.exe",
       "os": "windows",
       "version": "v2.0.0",
-      "download_count": 114,
+      "download_count": 115,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -25,7 +25,7 @@
       "version": "v2.4.0-linux-beta",
       "download_count": 3,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -35,7 +35,7 @@
       "version": "v2.4.0-macos-beta",
       "download_count": 1,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -45,7 +45,7 @@
       "version": "v2.5.0",
       "download_count": 10,
       "first_seen_at_utc": "2026-11-19T17:23:15Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -55,7 +55,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -65,7 +65,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -75,7 +75,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     },
     {
@@ -85,7 +85,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-10T03:45:47Z",
+      "last_seen_at_utc": "2026-12-10T18:58:11Z",
       "state": "published"
     }
   ]
