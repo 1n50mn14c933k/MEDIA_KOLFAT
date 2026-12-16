@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "repository": "1n50mn14c933k/MEDIA_KOLFAT",
-  "generated_at_utc": "2026-12-15T07:42:04Z",
+  "generated_at_utc": "2026-12-16T04:45:33Z",
   "rolling_14_days": {
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-15",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-16",
     "unique_visitors": 4,
     "views": 17
   }
