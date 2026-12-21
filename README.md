@@ -204,7 +204,12 @@ Thank you for supporting an independent project and helping shape what MEDIA KOL
 
 <p align="center"><img src="assets/official-downloads-security-notice-v2.svg" alt="Official downloads only: use trusted KOLFAT sources, avoid third-party installers and verify checksums" width="1000"></p>
 
-<p align="center"><a href="https://kolfat.app/"><strong>🌐 KOLFAT official website</strong></a> &nbsp; · &nbsp; <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases"><strong>🐙 Official GitHub Releases</strong></a> &nbsp; · &nbsp; <a href="https://apps.microsoft.com/detail/9p0x091t7mv4"><strong>🪟 Microsoft Store (Windows)</strong></a> &nbsp; · &nbsp; <a href="https://orionstore.pages.dev"><strong>🌌 Orion Store (Windows)</strong></a></p>
+<p align="center"><strong>Authorized download sources</strong></p>
+
+<p align="center">
+  <a href="https://kolfat.app/"><img src="assets/download-button-globe.svg" width="156" height="36" alt="KOLFAT Website"></a> &nbsp; <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases"><img src="assets/download-button-github.svg" width="156" height="36" alt="GitHub Releases"></a><br>
+  <a href="https://apps.microsoft.com/detail/9p0x091t7mv4"><img src="assets/download-button-store.svg" width="156" height="36" alt="Microsoft Store"></a> &nbsp; <a href="https://orionstore.pages.dev"><img src="assets/download-button-orbit.svg" width="156" height="36" alt="Orion Store"></a>
+</p>
 
 <p align="center"><sub>Orion Store is an authorized third-party listing. Until its download link is updated, use the official GitHub Releases or Microsoft Store for the current Windows version.</sub></p>
 
