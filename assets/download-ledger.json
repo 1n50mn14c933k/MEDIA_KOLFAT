@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "repository": "1n50mn14c933k/MEDIA_KOLFAT",
-  "updated_at_utc": "2026-12-22T07:57:58Z",
+  "updated_at_utc": "2026-12-22T13:41:50Z",
   "totals": {
     "windows": 140,
-    "linux": 11,
-    "macos": 1
+    "linux": 13,
+    "macos": 4
   },
   "assets": [
     {
@@ -15,7 +15,7 @@
       "version": "v2.0.0",
       "download_count": 130,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -25,7 +25,7 @@
       "version": "v2.4.0-linux-beta",
       "download_count": 3,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -35,7 +35,7 @@
       "version": "v2.4.0-macos-beta",
       "download_count": 1,
       "first_seen_at_utc": "2026-11-18T19:25:29Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -45,7 +45,7 @@
       "version": "v2.5.0",
       "download_count": 10,
       "first_seen_at_utc": "2026-11-19T17:23:15Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -55,7 +55,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -63,9 +63,9 @@
       "name": "media-kolfat_2.5.0-1_amd64.deb",
       "os": "linux",
       "version": "v2.5.0-linux",
-      "download_count": 2,
+      "download_count": 4,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -75,7 +75,7 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     },
     {
@@ -85,7 +85,17 @@
       "version": "v2.5.0-linux",
       "download_count": 2,
       "first_seen_at_utc": "2026-12-07T10:18:55Z",
-      "last_seen_at_utc": "2026-12-22T07:57:58Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
+      "state": "published"
+    },
+    {
+      "id": 921500962,
+      "name": "MEDIA_KOLFAT_macOS_2.5.0_arm64.dmg",
+      "os": "macos",
+      "version": "untagged-cbf8f55405b32df939b1",
+      "download_count": 3,
+      "first_seen_at_utc": "2026-12-22T13:41:50Z",
+      "last_seen_at_utc": "2026-12-22T13:41:50Z",
       "state": "published"
     }
   ]
