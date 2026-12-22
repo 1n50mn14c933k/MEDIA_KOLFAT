@@ -15,8 +15,8 @@
 <p align="center"><strong>🌐 Available app languages (Stable)</strong><br>English · Deutsch (German) · Español (Spanish) · فارسی (Persian / Farsi, RTL)</p>
 
 <p align="center">
-  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/graphs/traffic"><img src="assets/repository-visitors-weekly.svg?v=20261222T154134Z" alt="Unique GitHub repository visitors with visible dates for GitHub's rolling last 14 days" width="370" height="48"></a>
-  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/graphs/traffic"><img src="assets/repository-pageviews-weekly.svg?v=20261222T154134Z" alt="GitHub repository page views with visible dates for GitHub's rolling last 14 days" width="370" height="48"></a>
+  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/graphs/traffic"><img src="https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/refs/heads/automation/stats/assets/repository-visitors-weekly.svg" alt="Unique GitHub repository visitors with visible dates for GitHub's rolling last 14 days" width="370" height="48"></a>
+  <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/graphs/traffic"><img src="https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/refs/heads/automation/stats/assets/repository-pageviews-weekly.svg" alt="GitHub repository page views with visible dates for GitHub's rolling last 14 days" width="370" height="48"></a>
 </p>
 
 <p align="center">
@@ -375,7 +375,7 @@ See [LICENSE.md](LICENSE.md) for the repository's proprietary rights notice and 
       <sub>STABLE · EXE</sub>
       <p>
         <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases">
-          <img alt="Live Windows EXE download count" src="assets/download-count-windows.svg" height="32">
+          <img alt="Live Windows EXE download count" src="https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/refs/heads/automation/stats/assets/download-count-windows.svg" height="32">
         </a>
       </p>
     </td>
@@ -384,7 +384,7 @@ See [LICENSE.md](LICENSE.md) for the repository's proprietary rights notice and 
       <sub>STABLE · DEB / RPM / PACMAN / APPIMAGE</sub>
       <p>
         <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases">
-          <img alt="Live Linux package download count" src="assets/download-count-linux.svg" height="32">
+          <img alt="Live Linux package download count" src="https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/refs/heads/automation/stats/assets/download-count-linux.svg" height="32">
         </a>
       </p>
     </td>
@@ -393,7 +393,7 @@ See [LICENSE.md](LICENSE.md) for the repository's proprietary rights notice and 
       <sub>STABLE · DMG</sub>
       <p>
         <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases">
-          <img alt="Live macOS DMG download count" src="assets/download-count-macos.svg" height="32">
+          <img alt="Live macOS DMG download count" src="https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/refs/heads/automation/stats/assets/download-count-macos.svg" height="32">
         </a>
       </p>
     </td>
