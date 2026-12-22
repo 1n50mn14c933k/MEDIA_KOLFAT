@@ -37,7 +37,7 @@ jobs:
       - name: Validate without write permissions or secrets
         run: python3 -m unittest discover -s .github/scripts/tests -p "test_monitor_download_dashboard.py" -v && python3 -m py_compile .github/scripts/monitor_download_dashboard.py
   monitor:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request'))
+    if: github.repository == '1n50mn14c933k/MEDIA_KOLFAT' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && contains(fromJSON('["schedule","workflow_dispatch","push","release"]'), github.event.workflow_run.event)))
     permissions:
       contents: read
       actions: read

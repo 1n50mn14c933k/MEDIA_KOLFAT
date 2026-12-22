@@ -45,7 +45,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main
-          persist-credentials: true
+          persist-credentials: false
       - name: Run collector regression tests
         run: python3 -m unittest discover -s .github/scripts/tests -p "test_collect_repo_visitors.py" -v
       - name: Update verified rolling 14-day visitors and page views
@@ -53,11 +53,14 @@ jobs:
           KOLFAT_TRAFFIC_READ_TOKEN: ${{ secrets.KOLFAT_TRAFFIC_READ_TOKEN }}
         run: python3 .github/scripts/collect_repo_visitors.py
       - name: Commit verified traffic badges, counts and refreshed README image URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/repository-visitors.json assets/repository-visitors-weekly.svg assets/repository-pageviews-weekly.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore(stats): refresh verified rolling 14-day traffic badges"
+            gh auth setup-git --hostname github.com
             git push origin HEAD:main
           fi
