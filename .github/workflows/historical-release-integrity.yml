@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "47 5 * * *"
   workflow_dispatch:
+  release:
+    types: [published]
   push:
     branches: [main]
     paths:
