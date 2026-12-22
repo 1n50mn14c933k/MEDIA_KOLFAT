@@ -208,10 +208,8 @@ Thank you for supporting an independent project and helping shape what MEDIA KOL
 
 <p align="center">
   <a href="https://kolfat.app/"><img src="assets/download-button-globe.svg" width="210" height="48" alt="KOLFAT Website"></a> &nbsp; <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases"><img src="assets/download-button-github.svg" width="210" height="48" alt="GitHub Releases"></a><br>
-  <a href="https://apps.microsoft.com/detail/9p0x091t7mv4"><img src="assets/download-button-store.svg" width="210" height="48" alt="Microsoft Store"></a> &nbsp; <a href="https://orionstore.pages.dev"><img src="assets/download-button-orbit.svg" width="210" height="48" alt="Orion Store"></a>
+  <a href="https://apps.microsoft.com/detail/9p0x091t7mv4"><img src="assets/download-button-store.svg" width="210" height="48" alt="Microsoft Store"></a>
 </p>
-
-<p align="center"><sub>Orion Store is an authorized third-party listing. Until its download link is updated, use the official GitHub Releases or Microsoft Store for the current Windows version.</sub></p>
 
 <p align="center"><a href="https://ko-fi.com/kolfat_app"><img src="https://img.shields.io/badge/%F0%9F%A7%B9%F0%9F%AA%A3%E2%9D%A4%EF%B8%8F-Keep_Our_Maid_Alive%2C_Strong_%26_Cleaning%21-FF812E?style=for-the-badge&amp;labelColor=181818" alt="🧹🪣❤️ Keep Our Maid Alive, Strong &amp; Cleaning!" width="430"></a></p>
 
