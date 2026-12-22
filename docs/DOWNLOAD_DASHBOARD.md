@@ -37,7 +37,7 @@ from the actual release assets each day. Deleted/replaced assets can reset count
 negative daily rates are intentionally suppressed.
 
 The [GitHub Actions workflow](../.github/workflows/update-download-dashboard.yml)
-has two scheduled opportunities per hour at minutes 17 and 47 UTC, can run manually and is triggered by changes to the
+has two scheduled opportunities per hour at minutes 17 and 47 UTC, can run manually, on release publication (where GitHub emits the event), and is triggered by changes to the
 script/workflow. Its generated outputs include the historical SVG, history JSON, per-platform badges and lifetime ledger. The dashboard shows the latest
 **90 daily snapshots** for the chart, plus up to **7 days of hourly snapshots** for rate calculations; historical unknown hours are never fabricated.
 

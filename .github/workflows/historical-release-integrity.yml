@@ -32,8 +32,33 @@ jobs:
           import urllib.request
 
           # Fixed baseline captured from GitHub's own published release metadata
-          # on 2026-10-29. Never silently replace a baseline after an alert.
+          # on 2026-10-29 (historical) and 2026-12-22 (2.5.0 Stable).
+          # Never silently replace a baseline after an alert.
           expected = {
+              "untagged-cbf8f55405b32df939b1": {
+                  "tag_sha": "ef69744d9227b6b54a9913615600850537c72969",
+                  "assets": {
+                      "MEDIA_KOLFAT_macOS_2.5.0_arm64.dmg": "sha256:b6498529c13606f30c384e7328cb99d6eddb5c2e632e10045ae235e9277aeb96",
+                      "MEDIA_KOLFAT_macOS_2.5.0_arm64.dmg.sha256": "sha256:3429a93ef9a9fb7cef22d63c236989ee753a1d4a41bde4a568b2a6ebf03c5ac8",
+                  },
+              },
+              "v2.5.0-linux": {
+                  "tag_sha": "771f3935f4f4a9f028d3d005381c71e9cb861175",
+                  "assets": {
+                      "media-kolfat-2.5.0-1-x86_64.pkg.tar.zst": "sha256:69c8c34d65cc13552c524b4996fe81fe7f5a7b0301e2bd9c79babff8e1c85456",
+                      "media-kolfat-2.5.0-1.x86_64.rpm": "sha256:1a13832dd2106ea91f4e4e7b4517a9f4c0ba2978ea0f413b73ffa8df495f278b",
+                      "media-kolfat_2.5.0-1_amd64.deb": "sha256:24f243094f20816fa569f9ba6d22d52b793cb8e74136a38c94f05f87cc772c4c",
+                      "MEDIA_KOLFAT-2.5.0-linux-x86_64.AppImage": "sha256:897d2feff8203ea198ef05fa2185c9a4114312b6056c15f8448c4d84844ce166",
+                      "SHA256SUMS": "sha256:79d7d172f1945f0f65fe1f53e01e1b8384562434d9322e35c1710776eb3f1bbb",
+                  },
+              },
+              "v2.5.0": {
+                  "tag_sha": "771f3935f4f4a9f028d3d005381c71e9cb861175",
+                  "assets": {
+                      "MEDIA_KOLFAT_2.5.0_Setup.exe": "sha256:88f40f69ae3f1cfb9f660d2139ad1b5442236e95072194f97b02046e2077e52b",
+                      "MEDIA_KOLFAT_2.5.0_SHA256.txt": "sha256:a50d018538cab800e3c8d2c6f42f610b29b850c7428452066f81b784e24392f6",
+                  },
+              },
               "v2.0.0": {
                   "tag_sha": "863a8b003a3b66645951140eaffe26da944d490a",
                   "assets": {
@@ -98,5 +123,5 @@ jobs:
               for finding in findings:
                   print(f"::error::{finding}", file=sys.stderr)
               raise SystemExit(1)
-          print("All three historical MEDIA KOLFAT release identities verified.")
+          print(f"All {len(expected)} MEDIA KOLFAT release identities verified.")
           PY

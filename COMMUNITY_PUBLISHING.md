@@ -5,9 +5,9 @@ The current MEDIA KOLFAT 2.5.0 documentation sources live in this repository:
 - `wiki/` — 15 Wiki Markdown files (including Home, sidebar and two Persian guides)
 - `discussion-starters/` — 9 community starter posts
 - `.github/workflows/publish-wiki.yml` — Wiki publishing automation
-- `.github/workflows/publish-discussions.yml` — one-time, duplicate-aware Discussion publishing
+- `.github/workflows/publish-discussions.yml` — manual, title-aware Discussion publishing
 
-**Important:** Wiki Markdown is synchronized by the Wiki workflow on relevant pushes to main; Discussion starter files are not automatically posted. The two publishing workflows require repository-authenticated access. Do not paste tokens into Issues, Discussions, Wiki pages, source files or chat.
+**Important:** Wiki Markdown is synchronized by the Wiki workflow on relevant pushes to main; Discussion publishing is manual-only; starter file changes do not automatically create posts. The two publishing workflows require repository-authenticated access. Do not paste tokens into Issues, Discussions, Wiki pages, source files or chat.
 
 ## 1. Activate the Wiki once
 
@@ -30,7 +30,7 @@ The Wiki workflow copies the tracked Markdown files to the Wiki repository. It d
 5. Open **Actions → Publish MEDIA KOLFAT Discussion starters → Run workflow**.
 6. Check the workflow log and [Discussions](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/discussions).
 
-The script checks existing discussion titles before creating posts, so rerunning normally avoids duplicates. Existing discussions are not edited; changing a title can create a new discussion on a subsequent manual run. Review starter changes before rerunning.
+The script checks existing discussion titles before creating posts, so rerunning normally avoids duplicates. Existing discussions are not edited; changing a title can create a new discussion on a subsequent manual run. Review starter changes before rerunning. The manual workflow creates missing titles only. Update older live posts deliberately rather than deleting conversations or rerunning the publisher to synchronize them.
 
 ## 3. After publication
 

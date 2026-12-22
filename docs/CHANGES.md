@@ -1,3 +1,9 @@
+## 2026-12-22 — Repository maintenance audit remediation
+
+Corrected broken documentation links and the current Windows/Linux/macOS release cross-references; restricted release-note synchronization to the three verified current stable releases, preserving historical records; added current stable immutable release digests to integrity monitoring; added dashboard refresh on release publication; made discussion-starter publishing manual-only to avoid automatic duplicates; removed the unused Orion Store badge. No release assets, tags or recorded download history are edited by this documentation commit. The collector refreshes counters using official release asset metadata.
+
+---
+
 ## 2026-12-22 — Public documentation synchronized with all Stable 2.5.0 releases
 
 Updated the changelog, platform guide, roadmap, support and security guidance, release checklist, Wiki source pages, Discussion starter files and issue template to reflect Windows, Linux and macOS Apple Silicon Stable 2.5.0. Documented macOS compatibility, signing and known testing/renaming limitations; clarified free-forever policy and dashboard presentation. Preserved historical release records and download data. Documentation only; no binaries, release assets, counters or workflows changed.

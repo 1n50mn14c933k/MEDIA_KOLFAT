@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'release-notes/v*.md'
+      - 'release-notes/v2.5.0*.md'
       - '.github/workflows/sync-release-notes.yml'
   workflow_dispatch:
 
@@ -18,60 +18,62 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-
-      - name: Check published releases and note files
+      - name: Validate and synchronize current stable release descriptions only
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         shell: bash
         run: |
           set -euo pipefail
-          for tag in v1.0.0 v1.2.0 v1.4.0 v1.6.0 v2.0.0; do
-            test -s "release-notes/${tag}.md"
-            gh release view "$tag" --repo "$GH_REPO" >/dev/null
-          done
-          test -s "release-notes/v1.8.0.md"
-          name="$(gh api "repos/$GH_REPO/releases/417370501" --jq '.name')"
-          [[ "$name" == "MEDIA KOLFAT 1.8.0 🎉" ]] || exit 1
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess
 
-      - name: Update all six live release descriptions
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          for tag in v1.0.0 v1.2.0 v1.4.0 v1.6.0 v2.0.0; do
-            gh release edit "$tag" --repo "$GH_REPO" --notes-file "release-notes/${tag}.md"
-            echo "Updated $tag"
-          done
-          gh api --method PATCH "repos/$GH_REPO/releases/417370501" \
-            --raw-field "body=$(cat release-notes/v1.8.0.md)" >/dev/null
-          echo "Updated v1.8.0 by existing release ID"
+          repo = os.environ["GH_REPO"]
+          if repo != "1n50mn14c933k/MEDIA_KOLFAT":
+              raise SystemExit("Unexpected repository")
+          # Explicit release IDs protect the immutable macOS tag and historical releases.
+          releases = [[492792266,"untagged-cbf8f55405b32df939b1","v2.5.0-macos.md"],[472019845,"v2.5.0-linux","v2.5.0-linux.md"],[451187190,"v2.5.0","v2.5.0.md"]]
+          def api(path, payload=None):
+              cmd = ["gh", "api", path]
+              if payload is not None:
+                  cmd += ["--method", "PATCH", "--input", "-"]
+              return json.loads(subprocess.check_output(
+                  cmd, input=json.dumps(payload) if payload is not None else None, text=True))
 
-      - name: Verify all six release descriptions, dates and assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          for tag in v1.0.0 v1.2.0 v1.4.0 v1.6.0 v2.0.0; do
-            expected="$(cat "release-notes/${tag}.md")"
-            actual="$(gh release view "$tag" --repo "$GH_REPO" --json body --jq '.body')"
-            [[ "$expected" == "$actual" ]] || { echo "Mismatch $tag"; exit 1; }
-            [[ "$actual" != *"### ⚠️ Important"* ]] || exit 1
-            echo "Verified $tag"
-          done
-          expected="$(cat release-notes/v1.8.0.md)"
-          actual="$(gh api "repos/$GH_REPO/releases/417370501" --jq '.body')"
-          [[ "$expected" == "$actual" ]] || { echo "Mismatch v1.8.0"; exit 1; }
-          [[ "$actual" != *"### ⚠️ Important"* ]] || exit 1
-          echo "Verified v1.8.0"
-          test "$(gh release view v2.0.0 --repo "$GH_REPO" --json assets --jq '[.assets[].name] | index("MEDIA_KOLFAT_2.0.0_Setup.exe") != null')" = true
-          test "$(gh release view v2.0.0 --repo "$GH_REPO" --json assets --jq '[.assets[].name] | index("MEDIA_KOLFAT_2.0.0_SHA256.txt") != null')" = true
-          echo 'All six release descriptions match; v2.0.0 installer and checksum remain attached.'
+          def identity(r):
+              return (r["id"], r["tag_name"], r["name"], r["draft"],
+                      r["prerelease"], r["immutable"], r["published_at"],
+                      sorted((a["id"], a["name"], a.get("digest")) for a in r["assets"]))
+
+          pending = []
+          for rid, tag, filename in releases:
+              endpoint = f"repos/{repo}/releases/{rid}"
+              before = api(endpoint)
+              if before["id"] != rid or before["tag_name"] != tag or before["draft"] or before["prerelease"] or not before["immutable"] or not before["assets"]:
+                  raise SystemExit(f"Unexpected release identity: {tag}")
+              # Remove repository-only heading and original-release link from the file.
+              src = (pathlib.Path("release-notes") / filename).read_text(encoding="utf-8")
+              parts = src.split("\n\n", 2)
+              if len(parts) != 3 or not parts[0].startswith("# ") or not parts[1].startswith("[Original published GitHub release]("):
+                  raise SystemExit(f"Unexpected note format: {filename}")
+              body = parts[2].strip()
+              if not body or "2.5.0" not in body:
+                  raise SystemExit(f"Invalid notes: {filename}")
+              pending.append((endpoint, before, body))
+
+          for endpoint, before, body in pending:
+              if before["body"].strip().replace("\r\n", "\n") != body:
+                  api(endpoint, {"body": body})
+                  print("Updated release description:", before["tag_name"])
+              else:
+                  print("Already synchronized:", before["tag_name"])
+              after = api(endpoint)
+              if identity(before) != identity(after) or after["body"].strip().replace("\r\n", "\n") != body:
+                  raise SystemExit("Release verification failed: " + before["tag_name"])
+          print("All three stable descriptions verified; tags, assets and publication metadata unchanged.")
+          PY

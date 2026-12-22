@@ -23,7 +23,7 @@
   <a href="#-install--download">Download</a> ·
   <a href="https://kolfat.app/en/Media_Kolfat/">Website</a> ·
   <a href="#overview">Our Story</a> ·
-  <a href="#-development-timeline">Timeline</a> ·
+  <a href="docs/DEVELOPMENT_TIMELINE.md">Timeline</a> ·
   <a href="https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues">Bug Reports</a>
 </p>
 

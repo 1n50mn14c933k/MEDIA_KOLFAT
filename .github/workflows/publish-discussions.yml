@@ -2,12 +2,6 @@ name: Publish MEDIA KOLFAT Discussion starters
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'discussion-starters/**'
-      - '.github/workflows/publish-discussions.yml'
-      - '.github/scripts/publish_discussions.py'
 
 permissions:
   contents: read

@@ -5,6 +5,8 @@ on:
     # Two off-peak opportunities per hour; missed GitHub schedule events remain possible.
     - cron: "17,47 * * * *"
   workflow_dispatch:
+  release:
+    types: [published]
   pull_request:
     paths:
       - ".github/workflows/update-download-dashboard.yml"
@@ -21,7 +23,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: media-kolfat-download-dashboard-${{ github.ref }}
+  group: media-kolfat-download-dashboard-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: false
 
 jobs:
@@ -30,6 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
           persist-credentials: ${{ github.event_name != 'pull_request' }}
       - name: Test multi-platform asset classification and historical migration
         run: python3 -m unittest discover -s .github/scripts/tests -p "test_download_dashboard.py" -v

@@ -108,7 +108,7 @@ Future production changes will be documented here before publication. **MEDIA KO
 Production installers are provided through the Microsoft Store.
 
 - [Official Microsoft Store download](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare)
-- [GitHub release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-ce0d52a8f6375672fbad)
+- [GitHub release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v1.8.0)
 
 ---
 
