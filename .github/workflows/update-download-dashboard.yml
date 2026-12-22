@@ -10,12 +10,14 @@ on:
   pull_request:
     paths:
       - ".github/workflows/update-download-dashboard.yml"
+      - ".github/scripts/stats-branch.sh"
       - ".github/scripts/update_download_dashboard.py"
       - ".github/scripts/tests/test_download_dashboard.py"
   push:
     branches: [main]
     paths:
       - ".github/workflows/update-download-dashboard.yml"
+      - ".github/scripts/stats-branch.sh"
       - ".github/scripts/update_download_dashboard.py"
       - ".github/scripts/tests/test_download_dashboard.py"
 
@@ -49,6 +51,8 @@ jobs:
           persist-credentials: false
       - name: Test multi-platform asset classification and historical migration
         run: python3 -m unittest discover -s .github/scripts/tests -p "test_download_dashboard.py" -v
+      - name: Load permanent statistics branch
+        run: bash .github/scripts/stats-branch.sh load
       - name: Collect real counters and render SVG
         env:
           GH_TOKEN: ${{ github.token }}
@@ -67,19 +71,7 @@ jobs:
           grep -q "WINDOWS" assets/download-dashboard.svg
           grep -q "LINUX" assets/download-dashboard.svg
           grep -q "macOS" assets/download-dashboard.svg
-      - name: Commit refreshed dashboard only
+      - name: Publish refreshed dashboard assets only
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/download-ledger.json assets/download-dashboard.svg assets/download-dashboard-history.json assets/download-count-windows.svg assets/download-count-linux.svg assets/download-count-macos.svg
-          if git diff --cached --quiet; then
-            echo "Dashboard already up to date"
-            exit 0
-          fi
-          git commit -m "chore(stats): refresh Windows Linux macOS GitHub package dashboard"
-          gh auth setup-git --hostname github.com
-          git push origin HEAD:main
+        run: bash .github/scripts/stats-branch.sh publish downloads

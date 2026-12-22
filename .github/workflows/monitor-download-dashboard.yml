@@ -11,12 +11,14 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/monitor-download-dashboard.yml"
+      - ".github/scripts/stats-branch.sh"
       - ".github/scripts/monitor_download_dashboard.py"
       - ".github/scripts/update_download_dashboard.py"
       - ".github/scripts/tests/test_monitor_download_dashboard.py"
   pull_request:
     paths:
       - ".github/workflows/monitor-download-dashboard.yml"
+      - ".github/scripts/stats-branch.sh"
       - ".github/scripts/monitor_download_dashboard.py"
       - ".github/scripts/update_download_dashboard.py"
       - ".github/scripts/tests/test_monitor_download_dashboard.py"
@@ -53,6 +55,8 @@ jobs:
         run: |
           python3 -m unittest discover -s .github/scripts/tests -p "test_monitor_download_dashboard.py" -v
           python3 -m py_compile .github/scripts/monitor_download_dashboard.py
+      - name: Load permanent statistics branch
+        run: bash .github/scripts/stats-branch.sh load
       - name: Evaluate updater result and snapshot freshness
         env:
           GH_TOKEN: ${{ github.token }}

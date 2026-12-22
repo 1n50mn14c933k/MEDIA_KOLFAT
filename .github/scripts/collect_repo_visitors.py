@@ -145,7 +145,8 @@ def main():
                  data["start_date"], data["end_date"], Path("assets/repository-visitors-weekly.svg"))
     render_badge("GitHub repository page views", data["views"],
                  data["start_date"], data["end_date"], Path("assets/repository-pageviews-weekly.svg"))
-    refresh_readme_badge_urls(result["generated_at_utc"])
+    if os.getenv("KOLFAT_STATS_BRANCH") != "1":
+        refresh_readme_badge_urls(result["generated_at_utc"])
     print("Verified rolling 14 days:", data["start_date"], "through", data["end_date"],
           "; unique visitors:", data["unique_visitors"], "; page views:", data["views"])
 
