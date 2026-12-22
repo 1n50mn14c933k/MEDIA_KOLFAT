@@ -1,3 +1,9 @@
+## 2026-12-22 — Public repository preventive security hardening
+
+Separated pull request tests from privileged publishing jobs for dashboard updates, dashboard monitoring and visitor collection; restricted active publishing to trusted main/release events; disabled five completed one-time maintenance workflows by moving their original files into .github/archived-workflows; expanded credential detection and package hygiene, and prevented the hygiene check from printing potential credential matches. No release tags, assets, historical statistics, or repository settings changed. Historical workflow backups remain available for review. Native security settings, branch protections and signing are separate owner-controlled tasks.
+
+---
+
 ## 2026-12-22 — Repository maintenance audit remediation
 
 Corrected broken documentation links and the current Windows/Linux/macOS release cross-references; restricted release-note synchronization to the three verified current stable releases, preserving historical records; added current stable immutable release digests to integrity monitoring; added dashboard refresh on release publication; made discussion-starter publishing manual-only to avoid automatic duplicates; removed the unused Orion Store badge. No release assets, tags or recorded download history are edited by this documentation commit. The collector refreshes counters using official release asset metadata.

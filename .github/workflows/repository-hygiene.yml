@@ -17,6 +17,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Verify required public repository files exist
         shell: bash
@@ -80,9 +82,9 @@ jobs:
         run: |
           set -euo pipefail
 
-          if find . -type f \(             -iname "*.msix" -o             -iname "*.msixbundle" -o             -iname "*.appx" -o             -iname "*.appxbundle" -o             -iname "*.msi" -o             -iname "*.exe"           \) -print -quit | grep -q .; then
+          if find . -type f \(             -iname "*.msix" -o             -iname "*.msixbundle" -o             -iname "*.appx" -o             -iname "*.appxbundle" -o             -iname "*.msi" -o             -iname "*.exe" -o -iname "*.dmg" -o -iname "*.pkg" -o -iname "*.appimage" -o -iname "*.deb" -o -iname "*.rpm" -o -iname "*.pkg.tar.zst" -o -iname "*.snap" -o -iname "*.flatpak"           \) -print -quit | grep -q .; then
             echo "Production installer/package artifact found in the public repository."
-            echo "Use the Microsoft Store as the authoritative production distribution channel."
+            echo "Use official GitHub Releases or the Microsoft Store for distribution."
             exit 1
           fi
 
@@ -91,7 +93,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          if git grep -nEI             '(BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY|github_pat_[A-Za-z0-9_]+|ghp_[A-Za-z0-9]+|AKIA[0-9A-Z]{16})'             -- ':!*.md' ':!.github/workflows/repository-hygiene.yml'
+          if git grep -lEI             '(BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY|github_pat_[A-Za-z0-9_]+|ghp_[A-Za-z0-9]+|AKIA[0-9A-Z]{16})'             -- ':!*.md' ':!.github/workflows/repository-hygiene.yml' >/dev/null
           then
             echo "Potential credential material detected in tracked files."
             exit 1

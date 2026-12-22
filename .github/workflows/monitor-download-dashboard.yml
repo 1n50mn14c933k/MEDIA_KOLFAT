@@ -22,26 +22,38 @@ on:
       - ".github/scripts/tests/test_monitor_download_dashboard.py"
 permissions:
   contents: read
-  actions: read
-  issues: write
 concurrency:
   group: kolfat-dashboard-health
   cancel-in-progress: false
 jobs:
+  validate-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate without write permissions or secrets
+        run: python3 -m unittest discover -s .github/scripts/tests -p "test_monitor_download_dashboard.py" -v && python3 -m py_compile .github/scripts/monitor_download_dashboard.py
   monitor:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request'))
+    permissions:
+      contents: read
+      actions: read
+      issues: write
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout current branch
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ref: ${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
+          ref: main
           persist-credentials: false
       - name: Test health-check rules
         run: |
           python3 -m unittest discover -s .github/scripts/tests -p "test_monitor_download_dashboard.py" -v
           python3 -m py_compile .github/scripts/monitor_download_dashboard.py
       - name: Evaluate updater result and snapshot freshness
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -50,7 +62,6 @@ jobs:
             --json-out "$RUNNER_TEMP/health.json" \
             --issue-out "$RUNNER_TEMP/health.md"
       - name: Manage one deduplicated health alert issue
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

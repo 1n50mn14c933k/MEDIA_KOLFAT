@@ -20,24 +20,36 @@ on:
       - ".github/scripts/tests/test_download_dashboard.py"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: media-kolfat-download-dashboard-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  group: media-kolfat-stats-${{ github.event_name == 'pull_request' && format('dashboard-pr-{0}', github.ref) || 'main' }}
   cancel-in-progress: false
 
 jobs:
+  validate-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate without write permissions or secrets
+        run: python3 -m unittest discover -s .github/scripts/tests -p "test_download_dashboard.py" -v
   update:
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'release')
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
-          persist-credentials: ${{ github.event_name != 'pull_request' }}
+          ref: main
+          persist-credentials: true
       - name: Test multi-platform asset classification and historical migration
         run: python3 -m unittest discover -s .github/scripts/tests -p "test_download_dashboard.py" -v
       - name: Collect real counters and render SVG
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -56,7 +68,6 @@ jobs:
           grep -q "LINUX" assets/download-dashboard.svg
           grep -q "macOS" assets/download-dashboard.svg
       - name: Commit refreshed dashboard only
-        if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
