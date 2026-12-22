@@ -1,6 +1,6 @@
 # Guided Mode vs Advanced Mode
 
-MEDIA KOLFAT 2.0.0 provides **Guided** and **Advanced** experiences to serve different needs.
+MEDIA KOLFAT 2.5.0 provides **Guided** and **Advanced** experiences to serve different needs.
 
 | | Guided Mode | Advanced Mode |
 |---|---|---|

@@ -1,13 +1,13 @@
 # Publish the MEDIA KOLFAT Wiki and Discussions
 
-The current MEDIA KOLFAT 2.0.0 documentation sources live in this repository:
+The current MEDIA KOLFAT 2.5.0 documentation sources live in this repository:
 
 - `wiki/` — 15 Wiki Markdown files (including Home, sidebar and two Persian guides)
 - `discussion-starters/` — 9 community starter posts
 - `.github/workflows/publish-wiki.yml` — Wiki publishing automation
 - `.github/workflows/publish-discussions.yml` — one-time, duplicate-aware Discussion publishing
 
-**Important:** Committed Markdown files are **not automatically GitHub Wiki pages or Discussions**. The two publishing workflows require repository-authenticated access. Do not paste tokens into Issues, Discussions, Wiki pages, source files or chat.
+**Important:** Wiki Markdown is synchronized by the Wiki workflow on relevant pushes to main; Discussion starter files are not automatically posted. The two publishing workflows require repository-authenticated access. Do not paste tokens into Issues, Discussions, Wiki pages, source files or chat.
 
 ## 1. Activate the Wiki once
 
@@ -19,7 +19,7 @@ The current MEDIA KOLFAT 2.0.0 documentation sources live in this repository:
 6. Open **Actions → Publish MEDIA KOLFAT Wiki → Run workflow**.
 7. Verify the Wiki Home, sidebar and individual pages at [the Wiki](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/wiki).
 
-The Wiki workflow copies the tracked Markdown files to the Wiki repository. It doesn't delete unrelated existing pages. If no token is configured, the workflow explains why it skipped publication.
+The Wiki workflow copies the tracked Markdown files to the Wiki repository. It doesn't delete unrelated existing pages. Verify the workflow result and live Wiki after any update.
 
 ## 2. Prepare Discussions
 
@@ -30,14 +30,14 @@ The Wiki workflow copies the tracked Markdown files to the Wiki repository. It d
 5. Open **Actions → Publish MEDIA KOLFAT Discussion starters → Run workflow**.
 6. Check the workflow log and [Discussions](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/discussions).
 
-The script checks existing discussion titles before creating posts, so rerunning normally avoids duplicates. It does not create announcements or change repository configuration beyond creating requested discussions.
+The script checks existing discussion titles before creating posts, so rerunning normally avoids duplicates. Existing discussions are not edited; changing a title can create a new discussion on a subsequent manual run. Review starter changes before rerunning.
 
 ## 3. After publication
 
 - Link the live Wiki and Discussions from the website/README.
-- Consider pinning the Welcome discussion and current 2.0.0 feedback thread.
+- Consider pinning the Welcome discussion and current 2.5.0 feedback thread.
 - Monitor feedback when convenient; don't promise immediate support response times.
 - Keep reproducible bugs in Issues and suspected vulnerabilities in private reporting.
 - Review new Wiki content for accuracy whenever MEDIA KOLFAT releases a new version.
 
-**Safety:** Wiki and Discussion publishing does not publish proprietary source, installer artifacts, signing material, or private development information. Official EXE assets are released separately. The published guides describe already-announced user-facing functionality.
+**Safety:** Wiki and Discussion publishing does not publish proprietary source, installer artifacts, signing material, or private development information. Official application packages are released separately. The published guides describe already-announced user-facing functionality.

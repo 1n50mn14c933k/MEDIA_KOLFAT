@@ -1,3 +1,9 @@
+## 2026-12-22 — Public documentation synchronized with all Stable 2.5.0 releases
+
+Updated the changelog, platform guide, roadmap, support and security guidance, release checklist, Wiki source pages, Discussion starter files and issue template to reflect Windows, Linux and macOS Apple Silicon Stable 2.5.0. Documented macOS compatibility, signing and known testing/renaming limitations; clarified free-forever policy and dashboard presentation. Preserved historical release records and download data. Documentation only; no binaries, release assets, counters or workflows changed.
+
+---
+
 ## 2026-10-29 — Independent GitHub dashboard health monitor
 
 Added an independent scheduled/event-driven GitHub Actions monitor, with tested 48h staleness logic, latest completed updater failure detection, malformed history/SVG checking, and one deduplicated owner-assigned GitHub Issue for alerts. The updater now writes an exact UTC last_checked_at_utc timestamp without changing old download counts. No application files or release binaries modified. Rollback by reverting the monitor and timestamp addition while preserving all history snapshots; close any resulting issue if monitoring is intentionally disabled.

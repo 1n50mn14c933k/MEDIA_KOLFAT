@@ -41,6 +41,6 @@ Use **Duplicate Finder** to inspect duplicate findings and **Photos Health Check
 
 See [[File Safety, Privacy and Backups|File-Safety-Privacy-and-Backups]] and [[Troubleshooting and FAQ|Troubleshooting-and-FAQ]].
 
-## File Type Selection in 2.0.0
+## File Type Selection
 
 Select the file categories to organize before running the operation. Photos and videos are selected by default, while Other Files is optional. Seven destination categories are created only when required by the results. Review the destination and the selected COPY or MOVE mode carefully.

@@ -1,11 +1,12 @@
 # Getting Started with MEDIA KOLFAT
 
-This guide is for first-time users and people who prefer clear, predictable steps. It applies to the **Windows and Linux Stable 2.5.0**.
+This guide is for first-time users and people who prefer clear, predictable steps. It applies to the **Windows, Linux and macOS Apple Silicon Stable 2.5.0**.
 
 ## Before you begin
 
 - Install or update through the [official Microsoft Store listing](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) or download the [official GitHub Windows x64 EXE](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe). The EXE version does not receive automatic Store updates.
 - On Linux x86_64, choose DEB, RPM, pacman or AppImage from the [official Linux release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), verify SHA256SUMS and follow the installation instructions. Requires glibc 2.38+ and X11/XWayland.
+- On macOS, download the official DMG and verify its SHA-256 checksum from the [macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1) release. macOS requires Apple Silicon (arm64) and macOS 14+; the app is ad-hoc signed, not notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved. Follow the release instructions and retain backups.
 - Keep a separate backup of important photos and videos.
 - Make sure the drive or network location containing your files is connected and accessible.
 - Choose a destination with enough free space.

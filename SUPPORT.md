@@ -1,6 +1,6 @@
 # MEDIA KOLFAT Support
 
-MEDIA KOLFAT **2.5.0 Stable** is available for Windows and Linux through official GitHub Releases. Windows is also distributed through Microsoft Store; macOS Apple Silicon remains a 2.4.0 Public Beta:
+MEDIA KOLFAT **2.5.0 Stable** is available for Windows, Linux and macOS Apple Silicon through official GitHub Releases. Windows is also distributed through Microsoft Store:
 
 https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare
 
@@ -21,7 +21,7 @@ Before opening a new issue, search existing issues to avoid duplicates.
 A useful bug report includes:
 
 1. MEDIA KOLFAT version
-2. Operating system and version (Windows or Linux; for Linux include distribution and desktop environment)
+2. Operating system and version (Windows, Linux or macOS; include Linux distribution/desktop environment or Mac model where relevant)
 3. Steps to reproduce
 4. Expected result
 5. Actual result
@@ -33,7 +33,7 @@ Remove personal names, private file paths, media content, credentials and other 
 
 When diagnosing a problem, first verify:
 
-- MEDIA KOLFAT is up to date through its official distribution channel (Microsoft Store or the appropriate Windows/Linux GitHub release)
+- MEDIA KOLFAT is up to date through its official distribution channel (Microsoft Store or the appropriate platform-specific GitHub release)
 - Your operating system is up to date
 - The affected media source is still accessible
 - The application can access the relevant folders
@@ -66,6 +66,13 @@ For unexpected organization results, stop further file operations until you have
 - Include your distribution, desktop environment, package format, app version and sanitized errors in bug reports.
 - See the [platform guide](docs/PLATFORMS_AND_DOWNLOADS.md) for installation and limitations.
 
+## macOS Apple Silicon Stable 2.5.0
+
+- Download only the [macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1) DMG and verify its SHA-256 checksum.
+- Requires macOS 14+ on Apple Silicon (arm64); Intel Macs are not supported. The app is ad-hoc signed, not Apple-notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved.
+- Guided COPY and Advanced MOVE are available; test with a small sample, retain independent backups and verify the operation report.
+- Include your Mac model, macOS version, app version and sanitized error details in reports.
+
 ## Feature requests
 
 Feature requests are welcome through GitHub Issues.
@@ -85,9 +92,9 @@ See [SECURITY.md](SECURITY.md).
 - **SHA-256 checksum:** https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_SHA256.txt
 
 - **Linux x64 Stable:** [2.5.0 packages and checksums](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux)
-- **macOS:** [2.4.0 Public Beta](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.4.0-macos-beta), Apple Silicon only; MOVE disabled, unsigned and not notarized.
+- **macOS Apple Silicon:** [macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1), DMG and SHA-256 checksum.
 
-Store installations update through Microsoft Store; direct EXE and Linux package installations require the appropriate official GitHub release. Details: [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md). Do not disable Windows security controls or use unofficial mirrors.
+Store installations update through Microsoft Store; direct EXE, Linux and macOS package installations require the appropriate official GitHub release. Details: [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md). Do not disable Windows security controls or use unofficial mirrors.
 
 ## Legal and privacy
 

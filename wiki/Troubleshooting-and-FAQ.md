@@ -1,20 +1,24 @@
 # Troubleshooting and Frequently Asked Questions
 
-These checks are for MEDIA KOLFAT **2.5.0** on Windows and Linux (Windows-specific checks are labeled below).
+These checks are for MEDIA KOLFAT **2.5.0** on Windows, Linux and macOS Apple Silicon (Windows-specific checks are labeled below).
 
 ## Linux package will not start
 
 Confirm x86_64, glibc 2.38+ and X11 or XWayland. Native Wayland and ARM64 are not supported. Verify SHA256SUMS and choose the correct package format. For AppImage FUSE problems, see the extraction fallback in the [Linux release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux). Report your distribution, desktop environment and package format.
 
-## I cannot find the newest version in Microsoft Store
+## macOS package will not start
+
+macOS requires Apple Silicon (arm64) and macOS 14+; the app is ad-hoc signed, not notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved. Verify the DMG checksum, follow the [macOS release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1), and do not disable system security protections. Include your Mac model and OS version when reporting issues.
+
+## I cannot find the newest version in Microsoft Store (Windows)
 
 Open the product's [official Store listing](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) and check for an update. Store rollout and caching can vary by device or region. Verify the installed app version before assuming an update is available to your device. Never install packages from unofficial mirrors.
 
 ## My network drive or external disk is missing
 
-Confirm that the drive is connected, visible in Windows and accessible to your account. For network shares, check network connectivity and permissions. If the drive disconnects during organization, stop, reconnect and inspect the source, destination and report.
+Confirm that the drive is connected, visible to your operating system and accessible to your account. For network shares, check network connectivity and permissions. If the drive disconnects during organization, stop, reconnect and inspect the source, destination and report.
 
-## Organized files are hidden or missing from File Explorer
+## Organized files are hidden or missing from File Explorer (Windows)
 
 MEDIA KOLFAT includes fixes for hidden/system file attributes, including on network drives. Verify Windows Explorer view settings and check the destination and relevant file attributes. **Do not re-run MOVE or delete source files until you know where the media is.**
 

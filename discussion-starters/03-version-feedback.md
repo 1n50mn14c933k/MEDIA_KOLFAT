@@ -1,17 +1,11 @@
-# 🧪 MEDIA KOLFAT 2.0.0 — Share Your Experience
+# 🧪 MEDIA KOLFAT 2.5.0 — Share Your Experience
 
-MEDIA KOLFAT **2.0.0** introduces improvements to file selection, organization, network operations, localization and Windows distribution:
+MEDIA KOLFAT **2.5.0 Stable** is available on Windows, Linux and macOS Apple Silicon. Share your experience with guided discovery, Timeline, Advanced Search, organization reports, COPY and MOVE, or language and navigation improvements.
 
-- 🗂️ **File Type Selection:** Select files with extension counts and optional Other Files.
-- 📁 **Conditional Destination Folders:** Seven destination categories created only when needed.
-- 📦 **COPY & MOVE:** Additional organization support for optional Other Files.
-- 🌐 **SMB/NAS MOVE:** Improved network MOVE reliability for large collections.
-- 🌍 **Languages:** English, Persian (RTL), German and Spanish.
-- 🔐 **Safer Operations:** Improved symbolic-link and file safety.
-- 🖥️ **Direct EXE:** Windows x64 installer alongside Microsoft Store delivery.
+macOS requires Apple Silicon (arm64) and macOS 14+; the app is ad-hoc signed, not notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved.
 
-Have you tried version 2.0.0? What works well, and what needs improvement?
+What works well, and what needs improvement?
 
-For reproducible defects, please use [GitHub Issues](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues) and include your Windows version, MEDIA KOLFAT version, steps and sanitized evidence. **Do not share personal media, private paths or credentials.**
+For reproducible defects, please use [GitHub Issues](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/issues) and include your OS, MEDIA KOLFAT version, steps and sanitized evidence. **Do not share personal media, private paths or credentials.**
 
-[2.0.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.0.0) · [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) · [Windows EXE](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_Setup.exe)
+[Windows](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0) · [Linux](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) · [macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1) · [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare)

@@ -16,7 +16,7 @@ Provide enough information to reproduce and assess the issue without including u
 Useful information includes:
 
 - Affected MEDIA KOLFAT version
-- Operating system and version (Windows or Linux, with distro/desktop environment for Linux)
+- Operating system and version (Windows, Linux (distribution/desktop environment) or macOS (Mac model and OS version))
 - Vulnerability type and affected workflow
 - Reproduction steps or a minimal proof of concept
 - Security impact
@@ -43,7 +43,7 @@ Do not publish:
 
 - **Windows Stable:** MEDIA KOLFAT **2.5.0** (Store availability may differ).
 - **Linux Stable:** [**2.5.0**](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), x86_64 DEB, RPM, pacman and AppImage; Advanced MOVE available with safeguards. Verify SHA-256 checksums and review platform-specific limitations.
-- **macOS Public Beta:** **2.4.0**, Apple Silicon (M-series) DMG; beta testing and support are limited.
+- **macOS Stable:** [macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1), Apple Silicon DMG and checksum. Requires macOS 14+ on Apple Silicon (arm64); Intel Macs are not supported. The app is ad-hoc signed, not Apple-notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved.
 
 The official [platform and download guide](docs/PLATFORMS_AND_DOWNLOADS.md) explains distribution and validation boundaries.
 
@@ -56,7 +56,7 @@ Historical Linux pre-releases remain experimental; current Linux 2.5.0 is Stable
 
 ## Official software distribution
 
-Official distribution is through [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) and [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases). Windows and Linux use **separate** GitHub Releases. The current GitHub Windows EXE is unsigned; a SHA-256 checksum helps detect file changes but does not by itself establish publisher identity.
+Official distribution is through [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) and [GitHub Releases](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases). Windows, Linux and macOS use **separate** GitHub Releases. The current GitHub Windows EXE is unsigned; a SHA-256 checksum helps detect file changes but does not by itself establish publisher identity.
 
 Do not trust production installers from third-party mirrors unless KOLFAT explicitly identifies that source as official.
 

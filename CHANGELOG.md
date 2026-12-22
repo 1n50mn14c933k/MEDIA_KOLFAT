@@ -6,6 +6,20 @@ This changelog covers public product releases. Internal development builds, priv
 
 Public GitHub releases use `MAJOR.MINOR.PATCH` versioning. Microsoft Store packages use the Windows four-part version format, for example `2.0.0.0`.
 
+## [Unreleased]
+
+Future production changes will be documented here before publication. **MEDIA KOLFAT remains free forever.**
+
+## [2.5.0-macos] — 2026-12-22 (macOS Apple Silicon Stable)
+
+- First macOS Stable release, distributed as an ARM64 DMG with SHA-256 checksum and bundled .NET 10 runtime.
+- Smarter Guided discovery, Timeline, Advanced Search, redesigned Settings, improved navigation and offline HTML/TXT reports.
+- Supports Guided COPY and Advanced MOVE; native launch and manual COPY/MOVE verified on M3 Max running macOS 27.3.
+- English, German, Spanish and Persian (RTL).
+- Requires macOS 14+ on Apple Silicon (arm64); Intel Macs are not supported. The app is ad-hoc signed, not Apple-notarized. Avoid template-based Smart Batch Renaming; some automated native filesystem tests remain unresolved.
+
+[macOS 2.5.0 Stable](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1) · [Platform guide](docs/PLATFORMS_AND_DOWNLOADS.md)
+
 ## [2.5.0-linux] — 2026-12-07 (Linux Stable)
 
 - First Linux Stable release, with Guided and Advanced functionality aligned with Windows 2.5.0.
@@ -16,12 +30,6 @@ Public GitHub releases use `MAJOR.MINOR.PATCH` versioning. Microsoft Store packa
 - Published validation: 942 automated tests passed (9 environment skips), 98 additional acceptance checks and 383 release-gate checks passed.
 
 [Linux 2.5.0 Stable release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) · [Platform guide](docs/PLATFORMS_AND_DOWNLOADS.md)
-
-## [Unreleased]
-
-Future production changes will be documented here before publication. **MEDIA KOLFAT remains free forever.** Linux 2.5.0 is Stable; macOS Apple Silicon remains a separate experimental 2.4.0 Public Beta.
-
----
 
 ## [2.5.0] — 2026-11-19 (Windows Stable)
 

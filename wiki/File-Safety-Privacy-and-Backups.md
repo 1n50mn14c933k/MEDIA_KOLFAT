@@ -24,7 +24,7 @@ MEDIA KOLFAT provides Pause, Resume and Cancel controls. If an operation is inte
 
 ## Local processing and privacy
 
-Normal organization workflows process your media on your Windows computer; they do not require uploading your photo or video library to KOLFAT servers. The [Privacy Policy](https://kolfat.app/privacy/) is authoritative for current data handling.
+Normal organization workflows process your media on your computer; they do not require uploading your photo or video library to KOLFAT servers. The [Privacy Policy](https://kolfat.app/privacy/) is authoritative for current data handling.
 
 ## Publishing logs or screenshots
 

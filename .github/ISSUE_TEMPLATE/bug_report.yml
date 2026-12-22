@@ -16,7 +16,7 @@ body:
     attributes:
       label: MEDIA KOLFAT version
       description: Find the installed version in the application's About section.
-      placeholder: e.g. Windows 2.5.0 or Linux 2.5.0 Stable
+      placeholder: e.g. Windows, Linux or macOS 2.5.0 Stable
     validations:
       required: true
 
@@ -24,8 +24,8 @@ body:
     id: operating_system
     attributes:
       label: Operating system and version
-      description: Include Linux distribution and desktop environment if applicable.
-      placeholder: e.g. Windows 11 24H2 or Ubuntu 26.04 GNOME
+      description: Include Linux distribution and desktop environment, or Apple Silicon Mac model if applicable.
+      placeholder: e.g. Windows 11, Ubuntu 26.04 GNOME or macOS 27.3 (M3 Max)
     validations:
       required: true
 

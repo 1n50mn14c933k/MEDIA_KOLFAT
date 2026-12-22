@@ -1,6 +1,6 @@
 # Pause, Resume, Cancel and Progress Tracking
 
-MEDIA KOLFAT **2.0.0** provides control over photo and video organization.
+MEDIA KOLFAT **2.5.0** provides control over photo and video organization.
 
 ## Operation controls
 

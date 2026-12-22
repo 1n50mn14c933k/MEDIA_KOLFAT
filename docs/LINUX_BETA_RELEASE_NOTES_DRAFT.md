@@ -1,5 +1,7 @@
 # MEDIA KOLFAT 2.0 for Linux | Public Beta — Release Notes Draft
 
+> **Archived historical draft:** Superseded by the [Linux 2.5.0 Stable release](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux). Not current installation guidance.
+
 > **PREPARATION ONLY — NOT A PUBLISHED RELEASE.** Publish only after the final Linux Beta build, settings-reset fix, checksums and asset upload are verified. Choose a Linux-specific tag matching the actual final Beta package version. Mark the GitHub release as **Pre-release**; do not modify Windows stable `v2.0.0`.
 
 **Platform:** Linux x64 / AMD64  

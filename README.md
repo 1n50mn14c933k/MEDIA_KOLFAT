@@ -254,7 +254,7 @@ MEDIA KOLFAT uses local-first processing. **Windows, Linux and macOS Apple Silic
 
 **Important:** COPY preserves source files; MOVE can remove source files after a successful transfer. Verify your destination and keep independent backups of irreplaceable media.
 
-For version-specific additions and fixes, see the [Windows 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0) the [macOS 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1), and the [Linux 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), plus [CHANGELOG.md](CHANGELOG.md).
+For version-specific additions and fixes, see the [Windows 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0), the [macOS 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1), and the [Linux 2.5.0 release notes](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux), plus [CHANGELOG.md](CHANGELOG.md).
 
 ## Why choose MEDIA KOLFAT?
 

@@ -1,14 +1,16 @@
 # شروع کار با MEDIA KOLFAT
 
-**راهنمای فارسی نسخه پایدار ۲.۵.۰ — Windows و Linux**
+**راهنمای فارسی نسخه پایدار ۲.۵.۰ — Windows، Linux و macOS**
 
 نسخه پایدار لینوکس برای x86_64 در قالب‌های DEB، RPM، pacman و AppImage منتشر شده است. برای دانلود و بررسی SHA-256 به [صفحه رسمی انتشار لینوکس](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/v2.5.0-linux) مراجعه کنید. به glibc 2.38 یا جدیدتر و X11 یا XWayland نیاز است.
+
+نسخهٔ پایدار macOS 2.5.0 برای مک‌های Apple Silicon (arm64) با macOS 14 یا جدیدتر در قالب DMG منتشر شده است. [صفحهٔ رسمی انتشار macOS](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/tag/untagged-cbf8f55405b32df939b1) شامل فایل نصب و checksum است. برنامه ad-hoc signed است و تأیید notarization اپل را ندارد. از تغییر نام گروهی مبتنی بر الگو استفاده نکنید؛ برخی آزمون‌های خودکار فایل‌سیستم هنوز کامل نشده‌اند.
 
 MEDIA KOLFAT برای مرتب‌سازی عکس‌ها و ویدیوهای شما طراحی شده است. برای شروع، بهتر است از حالت راهنمای گام‌به‌گام (Guided Mode) و روش COPY استفاده کنید.
 
 ## پیش از شروع
 
-۱. برنامه را از [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) یا [نصاب رسمی GitHub برای ویندوز](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe) نصب کنید. نسخه GitHub به‌روزرسانی خودکار Microsoft Store را دریافت نمی‌کند.  
+۱. در ویندوز، برنامه را از [Microsoft Store](https://apps.microsoft.com/detail/9p0x091t7mv4?ocid=webpdpshare) یا [نصاب رسمی GitHub برای ویندوز](https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.5.0/MEDIA_KOLFAT_2.5.0_Setup.exe) نصب کنید. نسخه GitHub به‌روزرسانی خودکار Microsoft Store را دریافت نمی‌کند. در لینوکس و macOS از بستهٔ مخصوص سیستم‌عامل خود (پیوندهای بالا) استفاده کنید.  
 ۲. از عکس‌ها و ویدیوهای مهم خود روی یک فضای ذخیره‌سازی جداگانه نسخهٔ پشتیبان تهیه کنید.  
 ۳. از اتصال هارد اکسترنال یا مسیر شبکه و کافی بودن فضای مقصد مطمئن شوید.  
 ۴. ابتدا برنامه را با چند فایل آزمایشی اجرا کنید.
@@ -27,9 +29,9 @@ MEDIA KOLFAT برای مرتب‌سازی عکس‌ها و ویدیوهای شم
 
 در **Advanced Mode**، افزون بر COPY، گزینهٔ **MOVE** نیز در دسترس است. MOVE محل فایل‌های اصلی را تغییر می‌دهد؛ بنابراین فقط پس از تهیهٔ پشتیبان و بررسی دقیق مبدأ و مقصد از آن استفاده کنید.
 
-## امکانات نسخهٔ ۱.۸.۰
+## امکانات نسخهٔ ۲.۵.۰
 
-کنترل‌های Pause، Resume و Cancel، نمایش جزئیات پیشرفت، بهبود ایمنی MOVE و اصلاح انتخاب «Select All Visible» از ویژگی‌ها و اصلاحات این نسخه هستند.
+کنترل‌های Pause، Resume و Cancel، نمایش جزئیات پیشرفت، بهبود ایمنی MOVE و اصلاح انتخاب «Select All Visible» در نسخهٔ پایدار در دسترس هستند.
 
 **راهنمای تکمیلی:** [[ایمنی COPY و MOVE|COPY-and-MOVE-Safety-Persian]]
 
