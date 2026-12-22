@@ -24,12 +24,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          PUBLISHED_RELEASE_ID: ${{ github.event.release.id || '' }}
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import json
           import os
+          import re
           import sys
           import urllib.request
 
@@ -120,6 +122,31 @@ jobs:
                       print(f"PASS {tag}: tag and all published package digests match")
               except Exception as exc:
                   findings.append(f"{tag}: GitHub verification unavailable ({type(exc).__name__})")
+
+          # For every new release, validate the actual published object, including
+          # releases not yet recorded in the historical fixed baseline.
+          if os.environ.get("GITHUB_EVENT_NAME") == "release":
+              release_id = os.environ.get("PUBLISHED_RELEASE_ID", "")
+              if not release_id.isdecimal():
+                  findings.append("New release: missing event release ID")
+              else:
+                  try:
+                      published = github(f"releases/{release_id}")
+                      if published.get("draft") or not published.get("immutable"):
+                          findings.append("New release: published release is not immutable")
+                      assets = published.get("assets", [])
+                      if not assets:
+                          findings.append("New release: no published assets to verify")
+                      for asset in assets:
+                          digest = asset.get("digest")
+                          if (asset.get("state") != "uploaded" or not asset.get("size", 0)
+                              or not isinstance(digest, str)
+                              or not re.fullmatch(r"sha256:[0-9a-f]{64}", digest)):
+                              findings.append("New release: missing completed asset or SHA-256 digest")
+                      if not findings:
+                          print(f"New release {release_id}: immutable, all {len(assets)} assets have SHA-256 digests")
+                  except Exception as exc:
+                      findings.append(f"New release: GitHub verification unavailable ({type(exc).__name__})")
 
           if findings:
               for finding in findings:
