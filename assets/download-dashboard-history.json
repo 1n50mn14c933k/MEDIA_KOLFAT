@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_checked_at_utc": "2026-12-23T15:48:08Z",
+  "last_checked_at_utc": "2026-12-23T21:19:41Z",
   "snapshots": [
     {
       "date": "2026-10-27",
@@ -726,6 +726,14 @@
     },
     {
       "timestamp": "2026-12-23T15:48:08Z",
+      "counts": {
+        "windows": 141,
+        "linux": 13,
+        "macos": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-23T21:19:41Z",
       "counts": {
         "windows": 141,
         "linux": 13,
