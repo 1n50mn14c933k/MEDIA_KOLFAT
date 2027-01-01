@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_checked_at_utc": "2027-01-01T09:46:24Z",
+  "last_checked_at_utc": "2027-01-01T17:46:53Z",
   "snapshots": [
     {
       "date": "2026-10-27",
@@ -525,14 +525,6 @@
   ],
   "hourly_snapshots": [
     {
-      "timestamp": "2026-12-25T16:35:37Z",
-      "counts": {
-        "windows": 141,
-        "linux": 13,
-        "macos": 4
-      }
-    },
-    {
       "timestamp": "2026-12-25T21:37:22Z",
       "counts": {
         "windows": 143,
@@ -734,6 +726,14 @@
     },
     {
       "timestamp": "2027-01-01T09:46:24Z",
+      "counts": {
+        "windows": 149,
+        "linux": 16,
+        "macos": 6
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:46:53Z",
       "counts": {
         "windows": 149,
         "linux": 16,
