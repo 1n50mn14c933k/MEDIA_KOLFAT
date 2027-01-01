@@ -6,7 +6,7 @@
 <text x="1060" y="74" fill="#b3b3b3" text-anchor="end" font-family="Arial,sans-serif" font-size="13">Official GitHub release assets | Hourly checks</text>
 <path d="M38 91H1062" stroke="#444"/>
 <text x="45" y="123" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="16">ALL PLATFORMS - TOTAL PACKAGE DOWNLOADS</text>
-<text x="45" y="172" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">171</text>
+<text x="45" y="172" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">173</text>
 <text x="285" y="165" fill="#aaa" font-family="Arial,sans-serif" font-size="14">Each download counts a release asset, not an installation</text>
 <rect x="38" y="195" width="329" height="149" rx="14" fill="#171717" stroke="#555"/>
 <rect x="52" y="212" width="5" height="22" rx="2" fill="#e8edf1"/>
@@ -23,8 +23,8 @@
 <rect x="732" y="195" width="329" height="149" rx="14" fill="#171717" stroke="#555"/>
 <rect x="746" y="212" width="5" height="22" rx="2" fill="#9ca4ad"/>
 <text x="760" y="231" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">macOS</text>
-<text x="748" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">6</text>
-<text x="748" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +0.0 downloads/hour</text>
+<text x="748" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">8</text>
+<text x="748" y="313" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="12">Hourly rate: +0.4 downloads/hour</text>
 <text x="748" y="332" fill="#aeb0b2" font-family="Arial,sans-serif" font-size="11">2 downloadable package(s)</text>
 <text x="42" y="386" fill="#eee" font-family="Arial,sans-serif" font-size="19" font-weight="700">Cumulative downloads by platform</text>
 <text x="1052" y="385" fill="#aaa" text-anchor="end" font-family="Arial,sans-serif" font-size="12">Daily history (90 days) | Hourly checks</text>
@@ -169,7 +169,7 @@
 <circle cx="1010.5" cy="594.5" r="4.5" fill="#ff914d"/>
 <circle cx="1025.2" cy="594.5" r="4.5" fill="#ff914d"/>
 <circle cx="1040.0" cy="591.6" r="4.5" fill="#ff914d"/>
-<polyline points="139.3,606.0 154.1,606.0 168.8,606.0 183.6,606.0 198.4,606.0 213.1,606.0 227.9,606.0 242.7,606.0 257.4,606.0 272.2,606.0 287.0,606.0 301.7,606.0 316.5,606.0 331.2,606.0 346.0,606.0 360.8,606.0 375.5,606.0 390.3,606.0 405.1,606.0 419.8,606.0 434.6,606.0 449.4,606.0 464.1,606.0 478.9,606.0 493.7,606.0 508.4,606.0 523.2,606.0 538.0,606.0 552.7,606.0 567.5,606.0 582.3,606.0 597.0,606.0 611.8,606.0 626.6,606.0 641.3,606.0 656.1,606.0 670.9,606.0 685.6,606.0 700.4,606.0 715.2,606.0 729.9,606.0 744.7,606.0 759.5,606.0 774.2,606.0 789.0,606.0 803.8,606.0 818.5,606.0 833.3,606.0 848.0,606.0 862.8,606.0 877.6,606.0 892.3,603.2 907.1,603.2 921.9,603.2 936.6,603.2 951.4,603.2 966.2,603.2 980.9,603.2 995.7,602.2 1010.5,602.2 1025.2,602.2 1040.0,601.2" fill="none" stroke="#9ca4ad" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="139.3,606.0 154.1,606.0 168.8,606.0 183.6,606.0 198.4,606.0 213.1,606.0 227.9,606.0 242.7,606.0 257.4,606.0 272.2,606.0 287.0,606.0 301.7,606.0 316.5,606.0 331.2,606.0 346.0,606.0 360.8,606.0 375.5,606.0 390.3,606.0 405.1,606.0 419.8,606.0 434.6,606.0 449.4,606.0 464.1,606.0 478.9,606.0 493.7,606.0 508.4,606.0 523.2,606.0 538.0,606.0 552.7,606.0 567.5,606.0 582.3,606.0 597.0,606.0 611.8,606.0 626.6,606.0 641.3,606.0 656.1,606.0 670.9,606.0 685.6,606.0 700.4,606.0 715.2,606.0 729.9,606.0 744.7,606.0 759.5,606.0 774.2,606.0 789.0,606.0 803.8,606.0 818.5,606.0 833.3,606.0 848.0,606.0 862.8,606.0 877.6,606.0 892.3,603.2 907.1,603.2 921.9,603.2 936.6,603.2 951.4,603.2 966.2,603.2 980.9,603.2 995.7,602.2 1010.5,602.2 1025.2,602.2 1040.0,599.3" fill="none" stroke="#9ca4ad" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="139.3" cy="606.0" r="4.5" fill="#9ca4ad"/>
 <circle cx="154.1" cy="606.0" r="4.5" fill="#9ca4ad"/>
 <circle cx="168.8" cy="606.0" r="4.5" fill="#9ca4ad"/>
@@ -231,7 +231,7 @@
 <circle cx="995.7" cy="602.2" r="4.5" fill="#9ca4ad"/>
 <circle cx="1010.5" cy="602.2" r="4.5" fill="#9ca4ad"/>
 <circle cx="1025.2" cy="602.2" r="4.5" fill="#9ca4ad"/>
-<circle cx="1040.0" cy="601.2" r="4.5" fill="#9ca4ad"/>
+<circle cx="1040.0" cy="599.3" r="4.5" fill="#9ca4ad"/>
 <text x="95.0" y="627" text-anchor="middle" fill="#aaa" font-family="Arial,sans-serif" font-size="12">27 Oct</text>
 <text x="567.5" y="627" text-anchor="middle" fill="#aaa" font-family="Arial,sans-serif" font-size="12">30 Nov</text>
 <text x="1040.0" y="627" text-anchor="middle" fill="#aaa" font-family="Arial,sans-serif" font-size="12">01 Jan</text>
@@ -247,10 +247,10 @@
 <text x="1038" y="735" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">138</text>
 <text x="50" y="764" fill="#ddd" font-family="Arial,sans-serif" font-size="14">WINDOWS  |  MEDIA_KOLFAT_2.5.0_Setup.exe</text>
 <text x="1038" y="764" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">11</text>
-<text x="50" y="793" fill="#ddd" font-family="Arial,sans-serif" font-size="14">LINUX  |  media-kolfat_2.5.0-1_amd64.deb</text>
-<text x="1038" y="793" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">5</text>
-<text x="50" y="822" fill="#ddd" font-family="Arial,sans-serif" font-size="14">macOS  |  MEDIA_KOLFAT_macOS_2.5.0_arm64.dmg</text>
+<text x="50" y="793" fill="#ddd" font-family="Arial,sans-serif" font-size="14">macOS  |  MEDIA_KOLFAT_macOS_2.5.0_arm64.dmg</text>
+<text x="1038" y="793" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">7</text>
+<text x="50" y="822" fill="#ddd" font-family="Arial,sans-serif" font-size="14">LINUX  |  media-kolfat_2.5.0-1_amd64.deb</text>
 <text x="1038" y="822" fill="#fff" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700">5</text>
 <text x="50" y="853" fill="#aaa" font-family="Arial,sans-serif" font-size="12">+ 5 additional package(s) included in the totals</text>
-<text x="42" y="864" fill="#999" font-family="Arial,sans-serif" font-size="12">Last checked: 2027-01-01 17:46 UTC  |  Excludes checksums, source archives and draft releases  |  No in-app tracking</text>
+<text x="42" y="864" fill="#999" font-family="Arial,sans-serif" font-size="12">Last checked: 2027-01-01 22:55 UTC  |  Excludes checksums, source archives and draft releases  |  No in-app tracking</text>
 </svg>
